@@ -1,0 +1,44 @@
+! =========================================================
+! R6 (Generic Router-PT с 4 модулями PT-ROUTER-NM-1CFE в слотах 0..3)
+! Связи: Fa0/0 -> R4, Fa1/0 -> R1, Fa2/0 -> R3, Fa3/0 -> R5
+! =========================================================
+enable
+configure terminal
+hostname R6
+no ip domain-lookup
+
+interface FastEthernet0/0
+ description Link 2 to R4 (59.144.0.0/14)
+ ip address 59.144.0.2 255.252.0.0
+ no shutdown
+ exit
+
+interface FastEthernet1/0
+ description Link 3 to R1 (67.0.0.0/9)
+ ip address 67.0.0.2 255.128.0.0
+ no shutdown
+ exit
+
+interface FastEthernet2/0
+ description Link 4 to R3 (113.164.252.0/22)
+ ip address 113.164.252.1 255.255.252.0
+ no shutdown
+ exit
+
+interface FastEthernet3/0
+ description Link 8 to R5 (179.136.220.128/26)
+ ip address 179.136.220.129 255.255.255.192
+ no shutdown
+ exit
+
+router rip
+ version 2
+ no auto-summary
+ network 59.0.0.0
+ network 67.0.0.0
+ network 113.0.0.0
+ network 179.136.0.0
+ exit
+
+end
+write memory

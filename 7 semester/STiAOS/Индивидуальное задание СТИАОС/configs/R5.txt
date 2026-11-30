@@ -1,0 +1,30 @@
+! =========================================================
+! R5 (Cisco 2911) - Транзитный маршрутизатор
+! Связи: G0/0 -> R2, G0/1 -> R6
+! =========================================================
+enable
+configure terminal
+hostname R5
+no ip domain-lookup
+
+interface GigabitEthernet0/0
+ description Link 7 to R2 (163.252.28.0/25)
+ ip address 163.252.28.2 255.255.255.128
+ no shutdown
+ exit
+
+interface GigabitEthernet0/1
+ description Link 8 to R6 (179.136.220.128/26)
+ ip address 179.136.220.130 255.255.255.192
+ no shutdown
+ exit
+
+router rip
+ version 2
+ no auto-summary
+ network 163.252.0.0
+ network 179.136.0.0
+ exit
+
+end
+write memory

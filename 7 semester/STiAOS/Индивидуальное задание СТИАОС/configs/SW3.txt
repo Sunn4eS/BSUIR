@@ -1,0 +1,23 @@
+! =========================================================
+! SW3 (Cisco 2960) - Частная локальная сеть Net2 (10.10.3.0/24)
+! Порты: F0/1 -> R3 G0/2, F0/2 -> ServerPT3, F0/3 -> PC-Net2-1, F0/4 -> PC-Net2-2
+! =========================================================
+enable
+configure terminal
+hostname SW3
+no ip domain-lookup
+
+interface range FastEthernet0/1 - 4
+ switchport mode access
+ spanning-tree portfast
+ no shutdown
+ exit
+
+interface vlan 1
+ ip address 10.10.3.254 255.255.255.0
+ no shutdown
+ exit
+ip default-gateway 10.10.3.1
+
+end
+write memory

@@ -1,0 +1,37 @@
+! =========================================================
+! R4 (Cisco 2911) - Транзитный маршрутизатор
+! Связи: G0/0 -> R1, G0/1 -> R6, G0/2 -> R2
+! =========================================================
+enable
+configure terminal
+hostname R4
+no ip domain-lookup
+
+interface GigabitEthernet0/0
+ description Link 1 to R1 (27.136.0.0/13)
+ ip address 27.136.0.2 255.248.0.0
+ no shutdown
+ exit
+
+interface GigabitEthernet0/1
+ description Link 2 to R6 (59.144.0.0/14)
+ ip address 59.144.0.1 255.252.0.0
+ no shutdown
+ exit
+
+interface GigabitEthernet0/2
+ description Link 6 to R2 (149.148.168.0/22)
+ ip address 149.148.168.2 255.255.252.0
+ no shutdown
+ exit
+
+router rip
+ version 2
+ no auto-summary
+ network 27.0.0.0
+ network 59.0.0.0
+ network 149.148.0.0
+ exit
+
+end
+write memory

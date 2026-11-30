@@ -1,0 +1,23 @@
+! =========================================================
+! SW1 (Cisco 2960) - Частная локальная сеть Net1 (192.168.3.0/24)
+! Порты: F0/1 -> R2 Eth1/1, F0/2 -> ServerPT1, F0/3 -> PC-Net1-1, F0/4 -> PC-Net1-2
+! =========================================================
+enable
+configure terminal
+hostname SW1
+no ip domain-lookup
+
+interface range FastEthernet0/1 - 4
+ switchport mode access
+ spanning-tree portfast
+ no shutdown
+ exit
+
+interface vlan 1
+ ip address 192.168.3.254 255.255.255.0
+ no shutdown
+ exit
+ip default-gateway 192.168.3.1
+
+end
+write memory

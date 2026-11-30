@@ -1,0 +1,85 @@
+! =========================================================
+! R3 (Cisco 2911, узел Rj)
+! Связи: G0/0 -> R6, G0/1 -> SW2 (Trunk VLAN 1,2,3), G0/2 -> SW3 (Net2)
+! Технологии: RIPv2, Router-on-a-Stick, DHCP Relay, VPN GRE, Extended ACL
+! =========================================================
+enable
+configure terminal
+hostname R3
+no ip domain-lookup
+
+interface GigabitEthernet0/0
+ description Link 4 to R6 (113.164.252.0/22)
+ ip address 113.164.252.2 255.255.252.0
+ no shutdown
+ exit
+
+! --- Расширенный ACL для проводной сети (VLAN 3): запрет MAIL и Net2 ---
+ip access-list extended ACL_VLAN3_IN
+ remark Deny MAIL (SMTP 25, POP3 110, IMAP 143) and Net2 (10.10.3.0/24)
+ deny tcp 172.16.3.128 0.0.0.63 any eq 25
+ deny tcp 172.16.3.128 0.0.0.63 any eq 110
+ deny tcp 172.16.3.128 0.0.0.63 any eq 143
+ deny ip 172.16.3.128 0.0.0.63 10.10.3.0 0.0.0.255
+ permit ip any any
+ exit
+
+! --- Транк к SW2 и подинтерфейсы 802.1Q (FLSM 172.16.3.0/24 -> /26) ---
+interface GigabitEthernet0/1
+ description Trunk to SW2 G0/1
+ no ip address
+ no shutdown
+ exit
+
+interface GigabitEthernet0/1.1
+ description VLAN 1 Native (Management)
+ encapsulation dot1Q 1 native
+ ip address 172.16.3.1 255.255.255.192
+ exit
+
+interface GigabitEthernet0/1.2
+ description VLAN 2 Wireless (Linksys-WRT300N WAN)
+ encapsulation dot1Q 2
+ ip address 172.16.3.65 255.255.255.192
+ exit
+
+interface GigabitEthernet0/1.3
+ description VLAN 3 Wired LAN (DHCP Relay to R1 + ACL)
+ encapsulation dot1Q 3
+ ip address 172.16.3.129 255.255.255.192
+ ip helper-address 67.0.0.1
+ ip access-group ACL_VLAN3_IN in
+ exit
+
+! --- Частная локальная сеть Net2 (SW3) ---
+interface GigabitEthernet0/2
+ description Private LAN Net2 -> SW3 (10.10.3.0/24)
+ ip address 10.10.3.1 255.255.255.0
+ no shutdown
+ exit
+
+! --- VPN GRE-туннель к R2 (192.168.252.0/30) ---
+interface Tunnel0
+ description VPN GRE Tunnel to R2 (Net2 <-> Net1)
+ ip address 192.168.252.2 255.255.255.252
+ tunnel source 113.164.252.2
+ tunnel destination 140.247.26.65
+ exit
+
+! --- Статическая маршрутизация в туннеле (нечётный вариант 3) ---
+ip route 192.168.3.0 255.255.255.0 192.168.252.1
+
+! --- Динамическая маршрутизация RIPv2 + passive-interfaces на VLAN ---
+! Частная сеть Net2 (10.10.3.0/24) и туннель в RIP НЕ включаются
+router rip
+ version 2
+ no auto-summary
+ passive-interface GigabitEthernet0/1.1
+ passive-interface GigabitEthernet0/1.2
+ passive-interface GigabitEthernet0/1.3
+ network 113.0.0.0
+ network 172.16.0.0
+ exit
+
+end
+write memory

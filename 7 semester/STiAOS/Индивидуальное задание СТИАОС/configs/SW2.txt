@@ -1,0 +1,48 @@
+! =========================================================
+! SW2 (Cisco 2960) - Сегмент VLAN 1, VLAN 2 (Wi-Fi) и VLAN 3 (Проводная)
+! Порты: G0/1 -> R3 G0/1 (Trunk), F0/2 -> Linksys Internet (VLAN 2),
+!        F0/3 -> PC-VLAN3-1 (VLAN 3), F0/4 -> PC-VLAN3-2 (VLAN 3)
+! =========================================================
+enable
+configure terminal
+hostname SW2
+no ip domain-lookup
+
+vlan 2
+ name WIRELESS
+ exit
+vlan 3
+ name WIRED
+ exit
+
+interface GigabitEthernet0/1
+ description Trunk to R3 G0/1
+ switchport mode trunk
+ switchport trunk allowed vlan 1,2,3
+ no shutdown
+ exit
+
+interface FastEthernet0/2
+ description Linksys-WRT300N Internet Port
+ switchport mode access
+ switchport access vlan 2
+ spanning-tree portfast
+ no shutdown
+ exit
+
+interface range FastEthernet0/3 - 4
+ description Wired Hosts VLAN 3
+ switchport mode access
+ switchport access vlan 3
+ spanning-tree portfast
+ no shutdown
+ exit
+
+interface vlan 1
+ ip address 172.16.3.2 255.255.255.192
+ no shutdown
+ exit
+ip default-gateway 172.16.3.1
+
+end
+write memory
