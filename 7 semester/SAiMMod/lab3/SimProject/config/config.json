@@ -32,5 +32,167 @@
     "stop": 4.0,
     "step": 1.0,
     "replications_per_step": 50
+  },
+  "lab3_study": {
+    "target_response": "paint_queue_length",
+    "target_response_label": "Длина очереди на покраску",
+    "alpha": 0.05,
+    "warmup_time": 250.0,
+    "task1_normality": {
+      "long_sim_time": 25000.0,
+      "short_sim_time": 2000.0,
+      "n_replications": 1000,
+      "n_bins": 12
+    },
+    "task2_estimates": {
+      "sim_time": 15000.0,
+      "n_replications": 20
+    },
+    "task3_precision": {
+      "sim_time": 15000.0,
+      "max_replications": 500,
+      "target_rel_error": 0.05
+    },
+    "task4_transient": {
+      "obs_time": 2000.0,
+      "n_replications": 300,
+      "bin_width": 25.0,
+      "welch_window": 7,
+      "compare_durations": [400.0, 600.0, 800.0, 1000.0, 1500.0, 2500.0, 4000.0, 6000.0],
+      "short_test_time": 1000.0,
+      "bias_tol_pct": 2.0
+    },
+    "task5_continuous": {
+      "batch_len": 15000.0,
+      "n_batches": 20,
+      "acf_probe_lengths": [50.0, 100.0, 200.0, 500.0, 1000.0, 2000.0, 5000.0, 15000.0]
+    },
+    "task6_sensitivity": {
+      "sim_time": 10000.0,
+      "replications_per_point": 20,
+      "target_response_rel_tol": 0.05,
+      "parameters": [
+        {
+          "path": "arrival_rates.model_1_mean_interval",
+          "label": "Интервал прихода Модели 1",
+          "deltas": [-0.10, -0.05, -0.02, 0.0, 0.02, 0.05, 0.10]
+        },
+        {
+          "path": "arrival_rates.model_2_mean_interval",
+          "label": "Интервал прихода Модели 2",
+          "deltas": [-0.10, -0.05, -0.02, 0.0, 0.02, 0.05, 0.10]
+        },
+        {
+          "path": "service_times.body_repair.mean",
+          "label": "Среднее время кузовного ремонта",
+          "deltas": [-0.10, -0.05, -0.02, 0.0, 0.02, 0.05, 0.10]
+        },
+        {
+          "path": "service_times.body_repair.std",
+          "label": "СКО времени кузовного ремонта",
+          "deltas": [-0.25, -0.10, -0.05, 0.0, 0.05, 0.10, 0.25]
+        },
+        {
+          "path": "service_times.paint.mean_ratio",
+          "label": "Коэф. длительности покраски",
+          "deltas": [-0.10, -0.05, -0.02, 0.0, 0.02, 0.05, 0.10]
+        },
+        {
+          "path": "service_times.paint.std",
+          "label": "СКО времени покраски",
+          "deltas": [-0.25, -0.10, -0.05, 0.0, 0.05, 0.10, 0.25]
+        }
+      ]
+    }
+  },
+  "lab4_study": {
+    "target_response": "paint_queue_length",
+    "target_response_label": "Длина очереди на покраску",
+    "alpha": 0.05,
+    "task1_approximation": {
+      "param_path": "service_times.paint.mean_ratio",
+      "param_label": "Коэффициент длительности покраски",
+      "levels": [0.25, 0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60, 0.64],
+      "warmup_time": 500.0,
+      "sim_time": 20000.0,
+      "replications": 40
+    },
+    "task2_nonstationary": {
+      "sim_time": 8000.0,
+      "bin_width": 200.0,
+      "replications": 30,
+      "stationary_tail_start": 3500.0,
+      "initial_overrides": {
+        "arrival_rates.model_1_mean_interval": 6.5,
+        "arrival_rates.model_2_mean_interval": 4.7,
+        "resources.body_workstations": 5,
+        "resources.paint_chambers": 1
+      },
+      "initial_paint_queue": 10,
+      "resource_schedule": [
+        {
+          "time": 600.0,
+          "resource": "paint_chambers",
+          "delta": 1
+        },
+        {
+          "time": 1400.0,
+          "resource": "paint_chambers",
+          "delta": 1
+        }
+      ],
+      "stationary_ref_paint_chambers": 3
+    },
+    "task3_dispatching": {
+      "warmup_time": 250.0,
+      "sim_time": 15000.0,
+      "replications": 40,
+      "alternatives": [
+        {
+          "id": "baseline",
+          "label": "Альт. 1: Базовая (вытеснение М1>М2 + FIFO)",
+          "short_label": "Базовая\n(Preempt + FIFO)",
+          "body_policy": "preempt_m1",
+          "paint_policy": "fifo"
+        },
+        {
+          "id": "end_to_end_m1",
+          "label": "Альт. 2: Сквозной приоритет М1 (вытеснение М1>М2 + М1>М2 на покраске)",
+          "short_label": "Приоритет М1\n(Preempt + M1>M2)",
+          "body_policy": "preempt_m1",
+          "paint_policy": "priority_m1"
+        },
+        {
+          "id": "nonpreempt_spt",
+          "label": "Альт. 3: Оптимизация потока (без вытеснения М1>М2 + SPT на покраске)",
+          "short_label": "Без вытесн. + SPT\n(NonPreempt + SPT)",
+          "body_policy": "non_preempt_m1",
+          "paint_policy": "spt"
+        }
+      ]
+    },
+    "task4_two_factor": {
+      "warmup_time": 500.0,
+      "sim_time": 15000.0,
+      "replications": 20,
+      "factor_a": {
+        "path": "service_times.body_repair.mean",
+        "label": "Среднее время кузовного ремонта",
+        "short_label": "Кузовной ремонт X₁",
+        "levels": [8.0, 9.5, 11.0, 12.5, 14.0]
+      },
+      "factor_b": {
+        "path": "service_times.paint.mean_ratio",
+        "label": "Коэффициент длительности покраски",
+        "short_label": "Коэф. покраски X₂",
+        "levels": [0.32, 0.38, 0.44, 0.50, 0.56]
+      },
+      "criterion_weights": {
+        "paint_queue_length": 0.50,
+        "time_in_system_all": 0.25,
+        "body_queue_length": 0.15,
+        "preemptions_rate": 0.10
+      }
+    }
   }
 }

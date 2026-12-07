@@ -62,7 +62,7 @@ class SimulationVisualizer:
 
         df = df.copy()
         try:
-            df = df.sort_values(x_col).reset_index(drop=True)
+            df = df.sort_values(x_col, kind="mergesort").reset_index(drop=True)
         except Exception:
             pass
 
@@ -109,7 +109,7 @@ class SimulationVisualizer:
 
         df = df.copy()
         try:
-            df = df.sort_values(x_col).reset_index(drop=True)
+            df = df.sort_values(x_col, kind="mergesort").reset_index(drop=True)
         except Exception:
             pass
 
@@ -141,7 +141,7 @@ class SimulationVisualizer:
         x_col, y_col = SimulationVisualizer._get_xy(df)
         if not x_col or not y_col:
             return
-        df = df.sort_values(x_col).reset_index(drop=True)
+        df = df.sort_values(x_col, kind="mergesort").reset_index(drop=True)
 
         fig, ax = plt.subplots(figsize=(10, 6))
         ax.plot(
@@ -208,7 +208,7 @@ class SimulationVisualizer:
                         continue
                     if not pd.api.types.is_numeric_dtype(timeseries_df[col]):
                         continue
-                    df = timeseries_df.copy().sort_values("timestamp").reset_index(drop=True)
+                    df = timeseries_df.copy().sort_values("timestamp", kind="mergesort").reset_index(drop=True)
                     
                     # Точный интегральный расчет по всему прогону
                     df["mavg_cum"] = SimulationVisualizer._calculate_time_weighted_cum_avg(
@@ -238,7 +238,7 @@ class SimulationVisualizer:
         try:
             cars_df = pd.read_csv(cars_csv)
             if not cars_df.empty and "exit_time" in cars_df.columns and "time_in_system" in cars_df.columns:
-                df = cars_df.copy().sort_values("exit_time").reset_index(drop=True)
+                df = cars_df.copy().sort_values("exit_time", kind="mergesort").reset_index(drop=True)
                 fig, ax = plt.subplots(figsize=(10, 6))
                 ax.scatter(df["exit_time"], df["time_in_system"], color="blue", s=12, alpha=0.7, label="time_in_system")
                 df["mavg_cum"] = df["time_in_system"].expanding(min_periods=1).mean()
