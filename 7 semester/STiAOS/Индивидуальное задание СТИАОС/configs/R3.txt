@@ -62,7 +62,7 @@ interface GigabitEthernet0/2
 interface Tunnel0
  description VPN GRE Tunnel to R2 (Net2 <-> Net1)
  ip address 192.168.252.2 255.255.255.252
- tunnel source 113.164.252.2
+ tunnel source GigabitEthernet0/0
  tunnel destination 140.247.26.65
  exit
 

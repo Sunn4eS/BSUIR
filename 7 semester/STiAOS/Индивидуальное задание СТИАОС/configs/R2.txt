@@ -50,7 +50,7 @@ ip nat inside source static 192.168.3.10 209.165.200.225
 interface Tunnel0
  description VPN GRE Tunnel to R3 (Net1 <-> Net2)
  ip address 192.168.252.1 255.255.255.252
- tunnel source 140.247.26.65
+ tunnel source FastEthernet0/0
  tunnel destination 113.164.252.2
  exit
 
