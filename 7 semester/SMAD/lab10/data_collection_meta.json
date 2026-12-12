@@ -1,0 +1,200 @@
+{
+  "source": "Realt.by (https://realt.by/sale/flats/)",
+  "total_market_district_tagged": 6230,
+  "n_rows": 700,
+  "n_cols": 31,
+  "districts": [
+    {
+      "district": "Центральный",
+      "total_market_listings": 510,
+      "market_share_pct": 8.19,
+      "pages_fetched": [
+        1,
+        6,
+        11,
+        16
+      ],
+      "pool_size": 120,
+      "sampled_rows": 57
+    },
+    {
+      "district": "Советский",
+      "total_market_listings": 483,
+      "market_share_pct": 7.75,
+      "pages_fetched": [
+        1,
+        6,
+        11,
+        16
+      ],
+      "pool_size": 120,
+      "sampled_rows": 54
+    },
+    {
+      "district": "Первомайский",
+      "total_market_listings": 471,
+      "market_share_pct": 7.56,
+      "pages_fetched": [
+        1,
+        6,
+        10,
+        15
+      ],
+      "pool_size": 120,
+      "sampled_rows": 53
+    },
+    {
+      "district": "Партизанский",
+      "total_market_listings": 203,
+      "market_share_pct": 3.26,
+      "pages_fetched": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "pool_size": 120,
+      "sampled_rows": 23
+    },
+    {
+      "district": "Заводской",
+      "total_market_listings": 218,
+      "market_share_pct": 3.5,
+      "pages_fetched": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "pool_size": 120,
+      "sampled_rows": 25
+    },
+    {
+      "district": "Ленинский",
+      "total_market_listings": 219,
+      "market_share_pct": 3.52,
+      "pages_fetched": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "pool_size": 120,
+      "sampled_rows": 25
+    },
+    {
+      "district": "Октябрьский",
+      "total_market_listings": 3096,
+      "market_share_pct": 49.7,
+      "pages_fetched": [
+        1,
+        8,
+        15,
+        21,
+        28,
+        35,
+        42,
+        49,
+        55,
+        62,
+        69,
+        76,
+        83,
+        89,
+        96,
+        103
+      ],
+      "pool_size": 480,
+      "sampled_rows": 348
+    },
+    {
+      "district": "Московский",
+      "total_market_listings": 431,
+      "market_share_pct": 6.92,
+      "pages_fetched": [
+        1,
+        5,
+        10,
+        14
+      ],
+      "pool_size": 120,
+      "sampled_rows": 48
+    },
+    {
+      "district": "Фрунзенский",
+      "total_market_listings": 599,
+      "market_share_pct": 9.61,
+      "pages_fetched": [
+        1,
+        7,
+        13,
+        19
+      ],
+      "pool_size": 120,
+      "sampled_rows": 67
+    }
+  ],
+  "shortcut_maps": {
+    "houseType": {
+      "1": "Панельный",
+      "0": "Кирпичный",
+      "3": "Монолитный",
+      "5": "Силикатные блоки",
+      "11": "Каркасно-блочный",
+      "2": "Блок-комнаты",
+      "6": "Бревенчатый"
+    },
+    "repairState": {
+      "2": "хороший",
+      "3": "нормальный",
+      "5": "плохое состояние",
+      "7": "без отделки",
+      "8": "строительная отделка"
+    },
+    "balconyType": {
+      "27": "Есть",
+      "0": "Нет",
+      "2": "Лоджия"
+    },
+    "furniture": {
+      "1": "есть",
+      "0": "нет"
+    },
+    "metroTimeType": {
+      "1": "Пешком",
+      "2": "На транспорте"
+    },
+    "toilet": {
+      "0": "Раздельный",
+      "1": "Совмещенный",
+      "2": "2 и более"
+    },
+    "seller": {
+      "0": "Не указан",
+      "1": "Эксклюзив",
+      "2": "Хозяин",
+      "3": "Посредник",
+      "4": "Агентство",
+      "5": "Сотрудник",
+      "6": "Экскл. других агентств",
+      "7": "Не прозванивается"
+    },
+    "terms": {
+      "1": "Чистая продажа",
+      "2": "Обмен",
+      "3": "Обмен - разъезд",
+      "4": "Обмен - съезд"
+    },
+    "owner": {
+      "5": "частная",
+      "1": "государственная",
+      "4": "долевое строительство",
+      "6": "жилищные облигации"
+    },
+    "storeyType": {
+      "0": "первый-высокий",
+      "1": "первый-низкий",
+      "2": "технический этаж"
+    }
+  }
+}

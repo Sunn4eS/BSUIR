@@ -1,0 +1,3143 @@
+{
+  "eda": {
+    "n_raw": 700,
+    "n_cols_raw": 31,
+    "n_clean": 658,
+    "sensitivity_raw_vs_clean": {
+      "raw_price_usd_median": 113900.0,
+      "raw_price_usd_mean": 145145.4,
+      "clean_price_usd_median": 119000.0,
+      "clean_price_usd_mean": 149483.0,
+      "raw_price_m2_median": 2204.0,
+      "raw_price_m2_mean": 2275.1,
+      "clean_price_m2_median": 2239.0,
+      "clean_price_m2_mean": 2323.6
+    },
+    "duplicates": {
+      "exact_row": 0,
+      "uuid": 0,
+      "flat_key_address_rooms_area_storey": 42,
+      "flat_key_with_exact_price": 30
+    },
+    "anomalies": {
+      "storey_gt_storeys": 1,
+      "area_living_gt_total": 0,
+      "area_kitchen_gt_total": 0,
+      "building_year_gt_2026_under_construction": 224,
+      "is_minsk_world_count": 276
+    },
+    "missingness": [
+      {
+        "column": "uuid",
+        "dtype": "str",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "nunique": 700
+      },
+      {
+        "column": "code",
+        "dtype": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "nunique": 700
+      },
+      {
+        "column": "created_at",
+        "dtype": "str",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "nunique": 694
+      },
+      {
+        "column": "updated_at",
+        "dtype": "str",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "nunique": 595
+      },
+      {
+        "column": "district",
+        "dtype": "str",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "nunique": 9
+      },
+      {
+        "column": "address",
+        "dtype": "str",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "nunique": 407
+      },
+      {
+        "column": "street_name",
+        "dtype": "str",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "nunique": 207
+      },
+      {
+        "column": "rooms",
+        "dtype": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "nunique": 5
+      },
+      {
+        "column": "area_total",
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "nunique": 420
+      },
+      {
+        "column": "area_living",
+        "dtype": "float64",
+        "missing_count": 110,
+        "missing_pct": 15.71,
+        "nunique": 340
+      },
+      {
+        "column": "area_kitchen",
+        "dtype": "float64",
+        "missing_count": 424,
+        "missing_pct": 60.57,
+        "nunique": 122
+      },
+      {
+        "column": "storey",
+        "dtype": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "nunique": 25
+      },
+      {
+        "column": "storeys",
+        "dtype": "float64",
+        "missing_count": 102,
+        "missing_pct": 14.57,
+        "nunique": 29
+      },
+      {
+        "column": "building_year",
+        "dtype": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "nunique": 80
+      },
+      {
+        "column": "house_type",
+        "dtype": "str",
+        "missing_count": 189,
+        "missing_pct": 27.0,
+        "nunique": 6
+      },
+      {
+        "column": "repair_state",
+        "dtype": "str",
+        "missing_count": 142,
+        "missing_pct": 20.29,
+        "nunique": 5
+      },
+      {
+        "column": "balcony_type",
+        "dtype": "str",
+        "missing_count": 9,
+        "missing_pct": 1.29,
+        "nunique": 3
+      },
+      {
+        "column": "furniture",
+        "dtype": "str",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "nunique": 2
+      },
+      {
+        "column": "metro_station",
+        "dtype": "str",
+        "missing_count": 253,
+        "missing_pct": 36.14,
+        "nunique": 35
+      },
+      {
+        "column": "metro_line_id",
+        "dtype": "float64",
+        "missing_count": 253,
+        "missing_pct": 36.14,
+        "nunique": 3
+      },
+      {
+        "column": "metro_time_min",
+        "dtype": "float64",
+        "missing_count": 573,
+        "missing_pct": 81.86,
+        "nunique": 15
+      },
+      {
+        "column": "metro_time_type",
+        "dtype": "str",
+        "missing_count": 645,
+        "missing_pct": 92.14,
+        "nunique": 2
+      },
+      {
+        "column": "agency_name",
+        "dtype": "str",
+        "missing_count": 147,
+        "missing_pct": 21.0,
+        "nunique": 62
+      },
+      {
+        "column": "price_usd",
+        "dtype": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "nunique": 512
+      },
+      {
+        "column": "price_byn",
+        "dtype": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "nunique": 514
+      },
+      {
+        "column": "price_per_m2_usd",
+        "dtype": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "nunique": 494
+      },
+      {
+        "column": "price_change_dir",
+        "dtype": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "nunique": 3
+      },
+      {
+        "column": "has_video",
+        "dtype": "bool",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "nunique": 2
+      },
+      {
+        "column": "has_3d_tour",
+        "dtype": "bool",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "nunique": 1
+      },
+      {
+        "column": "lon",
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "nunique": 378
+      },
+      {
+        "column": "lat",
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "nunique": 355
+      }
+    ],
+    "outliers": {
+      "price_usd": {
+        "iqr_lower_1_5": -60089.38,
+        "iqr_upper_1_5": 320033.62,
+        "n_iqr_1_5": 41,
+        "iqr_upper_3_0": 462579.75,
+        "n_extreme_iqr_3_0": 11,
+        "n_z_gt_3": 13,
+        "n_gt_3x_median": 25
+      },
+      "price_per_m2_usd": {
+        "iqr_lower_1_5": -173.25,
+        "iqr_upper_1_5": 4592.75,
+        "n_iqr_1_5": 7,
+        "iqr_upper_3_0": 6380.0,
+        "n_extreme_iqr_3_0": 0,
+        "n_z_gt_3": 3,
+        "n_gt_3x_median": 0
+      },
+      "area_total": {
+        "iqr_lower_1_5": 3.5,
+        "iqr_upper_1_5": 111.5,
+        "n_iqr_1_5": 44,
+        "iqr_upper_3_0": 152.0,
+        "n_extreme_iqr_3_0": 16,
+        "n_z_gt_3": 13,
+        "n_gt_3x_median": 12
+      }
+    }
+  },
+  "descriptive": {
+    "overall": {
+      "price_usd": {
+        "n": 658,
+        "mean": 149483.027,
+        "trimmed_mean_5pct": 137706.971,
+        "median": 119000.0,
+        "modal_interval": [
+          39037.0,
+          103498.7
+        ],
+        "variance": 9710061812.255,
+        "std": 98539.646,
+        "cv_pct": 65.92,
+        "min": 39037.0,
+        "q25": 82456.75,
+        "q75": 177487.5,
+        "max": 683654.0,
+        "iqr": 95030.75,
+        "mad": 40986.0,
+        "skewness": 2.181,
+        "kurtosis_excess": 6.132,
+        "ci95_t_mean": [
+          141939.978,
+          157026.076
+        ],
+        "ci95_boot_mean": [
+          141990.103,
+          157157.643
+        ],
+        "ci95_boot_median": [
+          111067.0,
+          123895.638
+        ]
+      },
+      "price_per_m2_usd": {
+        "n": 658,
+        "mean": 2323.647,
+        "trimmed_mean_5pct": 2281.306,
+        "median": 2239.0,
+        "modal_interval": [
+          1321.2,
+          1853.4
+        ],
+        "variance": 682964.774,
+        "std": 826.417,
+        "cv_pct": 35.57,
+        "min": 789.0,
+        "q25": 1614.0,
+        "q75": 2805.5,
+        "max": 6111.0,
+        "iqr": 1191.5,
+        "mad": 597.0,
+        "skewness": 0.835,
+        "kurtosis_excess": 0.748,
+        "ci95_t_mean": [
+          2260.387,
+          2386.908
+        ],
+        "ci95_boot_mean": [
+          2258.617,
+          2387.972
+        ],
+        "ci95_boot_median": [
+          2181.0,
+          2273.0
+        ]
+      },
+      "area_total": {
+        "n": 658,
+        "mean": 63.695,
+        "trimmed_mean_5pct": 59.801,
+        "median": 56.55,
+        "modal_interval": [
+          23.9,
+          53.19
+        ],
+        "variance": 1046.257,
+        "std": 32.346,
+        "cv_pct": 50.78,
+        "min": 23.9,
+        "q25": 44.0,
+        "q75": 71.0,
+        "max": 316.8,
+        "iqr": 27.0,
+        "mad": 13.375,
+        "skewness": 3.019,
+        "kurtosis_excess": 14.212,
+        "ci95_t_mean": [
+          61.219,
+          66.171
+        ],
+        "ci95_boot_mean": [
+          61.307,
+          66.314
+        ],
+        "ci95_boot_median": [
+          53.2,
+          59.2
+        ]
+      },
+      "area_living": {
+        "n": 561,
+        "mean": 44.848,
+        "trimmed_mean_5pct": 42.363,
+        "median": 40.0,
+        "modal_interval": [
+          27.54,
+          45.08
+        ],
+        "variance": 546.684,
+        "std": 23.381,
+        "cv_pct": 52.13,
+        "min": 10.0,
+        "q25": 31.4,
+        "q75": 51.6,
+        "max": 185.4,
+        "iqr": 20.2,
+        "mad": 9.5,
+        "skewness": 2.373,
+        "kurtosis_excess": 8.753,
+        "ci95_t_mean": [
+          42.909,
+          46.787
+        ],
+        "ci95_boot_mean": [
+          42.939,
+          46.814
+        ],
+        "ci95_boot_median": [
+          38.2,
+          41.0
+        ]
+      },
+      "building_year": {
+        "n": 658,
+        "mean": 2008.38,
+        "trimmed_mean_5pct": 2010.359,
+        "median": 2020.0,
+        "modal_interval": [
+          2016.9,
+          2028.0
+        ],
+        "variance": 549.831,
+        "std": 23.448,
+        "cv_pct": 1.17,
+        "min": 1917.0,
+        "q25": 1993.0,
+        "q75": 2027.0,
+        "max": 2028.0,
+        "iqr": 34.0,
+        "mad": 7.0,
+        "skewness": -1.152,
+        "kurtosis_excess": 0.064,
+        "ci95_t_mean": [
+          2006.585,
+          2010.175
+        ],
+        "ci95_boot_mean": [
+          2006.62,
+          2010.192
+        ],
+        "ci95_boot_median": [
+          2018.0,
+          2021.5
+        ]
+      },
+      "dist_center_km": {
+        "n": 658,
+        "mean": 5.02,
+        "trimmed_mean_5pct": 4.95,
+        "median": 4.353,
+        "modal_interval": [
+          3.42,
+          4.87
+        ],
+        "variance": 4.214,
+        "std": 2.053,
+        "cv_pct": 40.89,
+        "min": 0.524,
+        "q25": 3.967,
+        "q75": 6.287,
+        "max": 14.998,
+        "iqr": 2.32,
+        "mad": 0.682,
+        "skewness": 0.835,
+        "kurtosis_excess": 0.969,
+        "ci95_t_mean": [
+          4.863,
+          5.177
+        ],
+        "ci95_boot_mean": [
+          4.865,
+          5.179
+        ],
+        "ci95_boot_median": [
+          4.305,
+          4.358
+        ]
+      },
+      "dist_metro_m": {
+        "n": 658,
+        "mean": 1265.659,
+        "trimmed_mean_5pct": 1136.304,
+        "median": 783.034,
+        "modal_interval": [
+          68.52,
+          696.89
+        ],
+        "variance": 1319558.482,
+        "std": 1148.72,
+        "cv_pct": 90.76,
+        "min": 68.525,
+        "q25": 506.816,
+        "q75": 1513.712,
+        "max": 6352.198,
+        "iqr": 1006.896,
+        "mad": 385.118,
+        "skewness": 1.796,
+        "kurtosis_excess": 3.024,
+        "ci95_t_mean": [
+          1177.727,
+          1353.592
+        ],
+        "ci95_boot_mean": [
+          1181.318,
+          1355.344
+        ],
+        "ci95_boot_median": [
+          738.739,
+          815.393
+        ]
+      },
+      "log_price_usd": {
+        "n": 658,
+        "mean": 11.756,
+        "trimmed_mean_5pct": 11.728,
+        "median": 11.687,
+        "modal_interval": [
+          11.43,
+          11.72
+        ],
+        "variance": 0.287,
+        "std": 0.536,
+        "cv_pct": 4.56,
+        "min": 10.572,
+        "q25": 11.32,
+        "q75": 12.087,
+        "max": 13.435,
+        "iqr": 0.767,
+        "mad": 0.375,
+        "skewness": 0.664,
+        "kurtosis_excess": -0.097,
+        "ci95_t_mean": [
+          11.715,
+          11.797
+        ],
+        "ci95_boot_mean": [
+          11.714,
+          11.797
+        ],
+        "ci95_boot_median": [
+          11.618,
+          11.727
+        ]
+      },
+      "log_price_m2": {
+        "n": 658,
+        "mean": 7.69,
+        "trimmed_mean_5pct": 7.69,
+        "median": 7.714,
+        "modal_interval": [
+          7.69,
+          7.9
+        ],
+        "variance": 0.123,
+        "std": 0.351,
+        "cv_pct": 4.57,
+        "min": 6.671,
+        "q25": 7.386,
+        "q75": 7.939,
+        "max": 8.718,
+        "iqr": 0.553,
+        "mad": 0.267,
+        "skewness": -0.008,
+        "kurtosis_excess": -0.453,
+        "ci95_t_mean": [
+          7.663,
+          7.717
+        ],
+        "ci95_boot_mean": [
+          7.661,
+          7.717
+        ],
+        "ci95_boot_median": [
+          7.688,
+          7.729
+        ]
+      },
+      "price_usd_geom": {
+        "geom_mean": 127480.68,
+        "ci95_geom_mean": [
+          122356.61,
+          132819.32
+        ]
+      },
+      "price_per_m2_geom": {
+        "geom_mean": 2185.68,
+        "ci95_geom_mean": [
+          2127.72,
+          2245.23
+        ]
+      }
+    },
+    "by_district_price_m2": {
+      "Заводской": {
+        "n": 25,
+        "mean": 2119.52,
+        "trimmed_mean_5pct": 2112.348,
+        "median": 2077.0,
+        "modal_interval": [
+          1793.4,
+          2065.8
+        ],
+        "variance": 112923.843,
+        "std": 336.041,
+        "cv_pct": 15.85,
+        "min": 1521.0,
+        "q25": 1906.0,
+        "q75": 2320.0,
+        "max": 2883.0,
+        "iqr": 414.0,
+        "mad": 201.0,
+        "skewness": 0.395,
+        "kurtosis_excess": -0.035,
+        "ci95_t_mean": [
+          1980.809,
+          2258.231
+        ],
+        "ci95_boot_mean": [
+          1989.28,
+          2252.561
+        ],
+        "ci95_boot_median": [
+          1941.0,
+          2312.0
+        ],
+        "mean_price_usd": 113740.8,
+        "median_price_usd": 105200.0,
+        "median_area": 49.7,
+        "share_new_build_pct": 4.0
+      },
+      "Ленинский": {
+        "n": 25,
+        "mean": 2373.04,
+        "trimmed_mean_5pct": 2335.435,
+        "median": 2222.0,
+        "modal_interval": [
+          2003.0,
+          2538.0
+        ],
+        "variance": 357724.79,
+        "std": 598.101,
+        "cv_pct": 25.2,
+        "min": 1468.0,
+        "q25": 2094.0,
+        "q75": 2452.0,
+        "max": 4143.0,
+        "iqr": 358.0,
+        "mad": 183.0,
+        "skewness": 1.268,
+        "kurtosis_excess": 2.46,
+        "ci95_t_mean": [
+          2126.156,
+          2619.924
+        ],
+        "ci95_boot_mean": [
+          2150.276,
+          2609.073
+        ],
+        "ci95_boot_median": [
+          2183.0,
+          2392.0
+        ],
+        "mean_price_usd": 165263.4,
+        "median_price_usd": 119922.0,
+        "median_area": 57.7,
+        "share_new_build_pct": 8.0
+      },
+      "Московский": {
+        "n": 48,
+        "mean": 2781.583,
+        "trimmed_mean_5pct": 2751.318,
+        "median": 2542.5,
+        "modal_interval": [
+          2047.83,
+          2583.67
+        ],
+        "variance": 623806.972,
+        "std": 789.815,
+        "cv_pct": 28.39,
+        "min": 1512.0,
+        "q25": 2205.5,
+        "q75": 3376.75,
+        "max": 4727.0,
+        "iqr": 1171.25,
+        "mad": 507.0,
+        "skewness": 0.663,
+        "kurtosis_excess": -0.191,
+        "ci95_t_mean": [
+          2552.245,
+          3010.922
+        ],
+        "ci95_boot_mean": [
+          2564.726,
+          2994.378
+        ],
+        "ci95_boot_median": [
+          2292.0,
+          3030.0
+        ],
+        "mean_price_usd": 187266.4,
+        "median_price_usd": 147117.5,
+        "median_area": 63.7,
+        "share_new_build_pct": 31.2
+      },
+      "Октябрьский": {
+        "n": 306,
+        "mean": 1947.68,
+        "trimmed_mean_5pct": 1900.87,
+        "median": 1573.5,
+        "modal_interval": [
+          1323.89,
+          1718.78
+        ],
+        "variance": 531891.3,
+        "std": 729.309,
+        "cv_pct": 37.45,
+        "min": 929.0,
+        "q25": 1457.75,
+        "q75": 2270.0,
+        "max": 4483.0,
+        "iqr": 812.25,
+        "mad": 255.0,
+        "skewness": 1.093,
+        "kurtosis_excess": 0.248,
+        "ci95_t_mean": [
+          1865.64,
+          2029.72
+        ],
+        "ci95_boot_mean": [
+          1865.232,
+          2030.297
+        ],
+        "ci95_boot_median": [
+          1555.0,
+          1728.0
+        ],
+        "mean_price_usd": 100976.3,
+        "median_price_usd": 83123.5,
+        "median_area": 46.0,
+        "share_new_build_pct": 91.5
+      },
+      "Партизанский": {
+        "n": 23,
+        "mean": 2430.913,
+        "trimmed_mean_5pct": 2416.095,
+        "median": 2457.0,
+        "modal_interval": [
+          2424.8,
+          2748.2
+        ],
+        "variance": 168894.538,
+        "std": 410.968,
+        "cv_pct": 16.91,
+        "min": 1778.0,
+        "q25": 2198.0,
+        "q75": 2696.5,
+        "max": 3395.0,
+        "iqr": 498.5,
+        "mad": 256.0,
+        "skewness": 0.241,
+        "kurtosis_excess": -0.043,
+        "ci95_t_mean": [
+          2253.197,
+          2608.629
+        ],
+        "ci95_boot_mean": [
+          2270.296,
+          2592.957
+        ],
+        "ci95_boot_median": [
+          2229.0,
+          2621.0
+        ],
+        "mean_price_usd": 174780.6,
+        "median_price_usd": 137000.0,
+        "median_area": 60.9,
+        "share_new_build_pct": 4.3
+      },
+      "Первомайский": {
+        "n": 53,
+        "mean": 2710.774,
+        "trimmed_mean_5pct": 2688.592,
+        "median": 2383.0,
+        "modal_interval": [
+          1602.67,
+          2416.33
+        ],
+        "variance": 722205.602,
+        "std": 849.827,
+        "cv_pct": 31.35,
+        "min": 789.0,
+        "q25": 2171.0,
+        "q75": 3089.0,
+        "max": 5671.0,
+        "iqr": 918.0,
+        "mad": 370.0,
+        "skewness": 0.945,
+        "kurtosis_excess": 1.932,
+        "ci95_t_mean": [
+          2476.532,
+          2945.015
+        ],
+        "ci95_boot_mean": [
+          2492.98,
+          2943.911
+        ],
+        "ci95_boot_median": [
+          2312.0,
+          2813.0
+        ],
+        "mean_price_usd": 224583.2,
+        "median_price_usd": 224626.0,
+        "median_area": 72.0,
+        "share_new_build_pct": 7.5
+      },
+      "Советский": {
+        "n": 54,
+        "mean": 2599.704,
+        "trimmed_mean_5pct": 2601.82,
+        "median": 2451.0,
+        "modal_interval": [
+          2073.67,
+          2659.0
+        ],
+        "variance": 441230.892,
+        "std": 664.252,
+        "cv_pct": 25.55,
+        "min": 903.0,
+        "q25": 2273.0,
+        "q75": 3009.25,
+        "max": 4415.0,
+        "iqr": 736.25,
+        "mad": 236.5,
+        "skewness": 0.335,
+        "kurtosis_excess": 1.284,
+        "ci95_t_mean": [
+          2418.398,
+          2781.01
+        ],
+        "ci95_boot_mean": [
+          2430.456,
+          2777.741
+        ],
+        "ci95_boot_median": [
+          2327.5,
+          2569.5
+        ],
+        "mean_price_usd": 196476.5,
+        "median_price_usd": 177500.0,
+        "median_area": 69.1,
+        "share_new_build_pct": 37.0
+      },
+      "Фрунзенский": {
+        "n": 67,
+        "mean": 2333.149,
+        "trimmed_mean_5pct": 2303.82,
+        "median": 2286.0,
+        "modal_interval": [
+          1739.0,
+          2054.57
+        ],
+        "variance": 177553.583,
+        "std": 421.371,
+        "cv_pct": 18.06,
+        "min": 1739.0,
+        "q25": 2022.5,
+        "q75": 2566.5,
+        "max": 3948.0,
+        "iqr": 544.0,
+        "mad": 276.0,
+        "skewness": 1.165,
+        "kurtosis_excess": 2.33,
+        "ci95_t_mean": [
+          2230.369,
+          2435.93
+        ],
+        "ci95_boot_mean": [
+          2235.227,
+          2437.01
+        ],
+        "ci95_boot_median": [
+          2139.0,
+          2430.0
+        ],
+        "mean_price_usd": 144585.2,
+        "median_price_usd": 125000.0,
+        "median_area": 57.7,
+        "share_new_build_pct": 4.5
+      },
+      "Центральный": {
+        "n": 57,
+        "mean": 3348.298,
+        "trimmed_mean_5pct": 3323.094,
+        "median": 3446.0,
+        "modal_interval": [
+          2981.0,
+          3763.5
+        ],
+        "variance": 766010.249,
+        "std": 875.22,
+        "cv_pct": 26.14,
+        "min": 1416.0,
+        "q25": 2774.0,
+        "q75": 3750.0,
+        "max": 6111.0,
+        "iqr": 976.0,
+        "mad": 437.0,
+        "skewness": 0.336,
+        "kurtosis_excess": 1.13,
+        "ci95_t_mean": [
+          3116.071,
+          3580.525
+        ],
+        "ci95_boot_mean": [
+          3124.039,
+          3572.357
+        ],
+        "ci95_boot_median": [
+          3245.0,
+          3626.0
+        ],
+        "mean_price_usd": 268024.6,
+        "median_price_usd": 223270.0,
+        "median_area": 66.8,
+        "share_new_build_pct": 24.6
+      }
+    },
+    "by_rooms_price_m2": {
+      "1": {
+        "n": 278,
+        "mean": 1880.399,
+        "trimmed_mean_5pct": 1835.044,
+        "median": 1558.0,
+        "modal_interval": [
+          1290.33,
+          1651.67
+        ],
+        "variance": 443781.699,
+        "std": 666.169,
+        "cv_pct": 35.43,
+        "min": 929.0,
+        "q25": 1451.0,
+        "q75": 2338.0,
+        "max": 4181.0,
+        "iqr": 887.0,
+        "mad": 227.5,
+        "skewness": 1.126,
+        "kurtosis_excess": 0.487,
+        "ci95_t_mean": [
+          1801.747,
+          1959.052
+        ],
+        "ci95_boot_mean": [
+          1802.862,
+          1958.883
+        ],
+        "ci95_boot_median": [
+          1555.0,
+          1643.0
+        ],
+        "mean_price_usd": 85978.1,
+        "median_price_usd": 80270.5,
+        "median_area": 44.6
+      },
+      "2": {
+        "n": 154,
+        "mean": 2709.571,
+        "trimmed_mean_5pct": 2660.421,
+        "median": 2396.5,
+        "modal_interval": [
+          1993.38,
+          2518.75
+        ],
+        "variance": 551423.41,
+        "std": 742.579,
+        "cv_pct": 27.41,
+        "min": 1468.0,
+        "q25": 2205.25,
+        "q75": 3246.5,
+        "max": 5671.0,
+        "iqr": 1041.25,
+        "mad": 335.5,
+        "skewness": 1.2,
+        "kurtosis_excess": 1.731,
+        "ci95_t_mean": [
+          2591.355,
+          2827.788
+        ],
+        "ci95_boot_mean": [
+          2595.713,
+          2829.984
+        ],
+        "ci95_boot_median": [
+          2306.5,
+          2595.5
+        ],
+        "mean_price_usd": 145859.4,
+        "median_price_usd": 124776.5,
+        "median_area": 49.7
+      },
+      "3": {
+        "n": 172,
+        "mean": 2711.994,
+        "trimmed_mean_5pct": 2673.096,
+        "median": 2482.5,
+        "modal_interval": [
+          1705.38,
+          2334.75
+        ],
+        "variance": 618153.889,
+        "std": 786.228,
+        "cv_pct": 28.99,
+        "min": 1076.0,
+        "q25": 2172.25,
+        "q75": 3233.25,
+        "max": 6111.0,
+        "iqr": 1061.0,
+        "mad": 476.0,
+        "skewness": 0.952,
+        "kurtosis_excess": 1.265,
+        "ci95_t_mean": [
+          2593.658,
+          2830.33
+        ],
+        "ci95_boot_mean": [
+          2598.25,
+          2834.652
+        ],
+        "ci95_boot_median": [
+          2333.0,
+          2731.5
+        ],
+        "mean_price_usd": 213849.4,
+        "median_price_usd": 184058.0,
+        "median_area": 68.6
+      },
+      "4": {
+        "n": 39,
+        "mean": 2338.205,
+        "trimmed_mean_5pct": 2325.0,
+        "median": 2087.0,
+        "modal_interval": [
+          2027.0,
+          2582.5
+        ],
+        "variance": 581497.009,
+        "std": 762.56,
+        "cv_pct": 32.61,
+        "min": 916.0,
+        "q25": 1891.5,
+        "q75": 2457.0,
+        "max": 4249.0,
+        "iqr": 565.5,
+        "mad": 276.0,
+        "skewness": 1.126,
+        "kurtosis_excess": 0.796,
+        "ci95_t_mean": [
+          2091.012,
+          2585.398
+        ],
+        "ci95_boot_mean": [
+          2115.178,
+          2577.187
+        ],
+        "ci95_boot_median": [
+          1992.0,
+          2314.0
+        ],
+        "mean_price_usd": 240755.8,
+        "median_price_usd": 237000.0,
+        "median_area": 99.2
+      },
+      "5": {
+        "n": 15,
+        "mean": 2085.467,
+        "trimmed_mean_5pct": 2085.467,
+        "median": 1956.0,
+        "modal_interval": [
+          1465.0,
+          2141.0
+        ],
+        "variance": 661253.267,
+        "std": 813.175,
+        "cv_pct": 38.99,
+        "min": 789.0,
+        "q25": 1611.0,
+        "q75": 2724.0,
+        "max": 3493.0,
+        "iqr": 1113.0,
+        "mad": 708.0,
+        "skewness": 0.069,
+        "kurtosis_excess": -0.798,
+        "ci95_t_mean": [
+          1635.145,
+          2535.788
+        ],
+        "ci95_boot_mean": [
+          1694.037,
+          2491.875
+        ],
+        "ci95_boot_median": [
+          1710.0,
+          2784.0
+        ],
+        "mean_price_usd": 388266.1,
+        "median_price_usd": 328000.0,
+        "median_area": 184.5
+      }
+    }
+  },
+  "hypotheses": {
+    "assumptions_normality": {
+      "price_usd": {
+        "shapiro_W": 0.7772,
+        "shapiro_p": 5.806805499703703e-29,
+        "dagostino_K2": 313.5,
+        "dagostino_p": 8.398816375714422e-69
+      },
+      "price_per_m2_usd": {
+        "shapiro_W": 0.9504,
+        "shapiro_p": 4.619411171405006e-14,
+        "dagostino_K2": 69.68,
+        "dagostino_p": 7.381579114844771e-16
+      },
+      "log_price_usd": {
+        "shapiro_W": 0.9536,
+        "shapiro_p": 1.558061995706189e-13,
+        "dagostino_K2": 41.46,
+        "dagostino_p": 9.915615550966685e-10
+      },
+      "log_price_m2": {
+        "shapiro_W": 0.9906,
+        "shapiro_p": 0.0003159649434695654,
+        "dagostino_K2": 9.18,
+        "dagostino_p": 0.010136011057829717
+      },
+      "area_total": {
+        "shapiro_W": 0.7403,
+        "shapiro_p": 8.323293028204828e-31,
+        "dagostino_K2": 461.27,
+        "dagostino_p": 6.848638736675775e-101
+      }
+    },
+    "assumptions_levene": {
+      "district": {
+        "raw_F": 3.262,
+        "raw_p": 0.0011808908843534336,
+        "log_F": 4.864,
+        "log_p": 7.633688412982032e-06
+      },
+      "house_type": {
+        "raw_F": 15.174,
+        "raw_p": 7.625759606266097e-14,
+        "log_F": 18.894,
+        "log_p": 3.749114956122358e-17
+      },
+      "repair_state": {
+        "raw_F": 13.49,
+        "raw_p": 1.7920992465708682e-10,
+        "log_F": 4.981,
+        "log_p": 0.0006012150524046928
+      },
+      "rooms": {
+        "raw_F": 1.686,
+        "raw_p": 0.15148263355644165,
+        "log_F": 2.257,
+        "log_p": 0.06161507573969779
+      }
+    },
+    "tests": {
+      "H1_districts": {
+        "kruskal_H": 188.625,
+        "kruskal_p": 1.585134490073962e-36,
+        "epsilon_sq": 0.2783,
+        "anova_log_F": 32.614,
+        "anova_log_p": 3.344968755037104e-43,
+        "n_sig_pairs_holm": 18,
+        "total_pairs": 36,
+        "top_sig_pairs": [
+          {
+            "pair": "Октябрьский vs Центральный",
+            "u": 1984.0,
+            "p_raw": 1.977638379392846e-20,
+            "diff_med": -1872.5,
+            "p_holm": 7.119498165814245e-19
+          },
+          {
+            "pair": "Московский vs Октябрьский",
+            "u": 11742.0,
+            "p_raw": 2.5092218100415505e-11,
+            "diff_med": 969.0,
+            "p_holm": 8.782276335145426e-10
+          },
+          {
+            "pair": "Фрунзенский vs Центральный",
+            "u": 582.5,
+            "p_raw": 2.915778790430389e-11,
+            "diff_med": -1160.0,
+            "p_holm": 9.913647887463323e-10
+          },
+          {
+            "pair": "Октябрьский vs Первомайский",
+            "u": 3597.0,
+            "p_raw": 9.837359850043714e-11,
+            "diff_med": -809.5,
+            "p_holm": 3.2463287505144256e-09
+          },
+          {
+            "pair": "Октябрьский vs Советский",
+            "u": 3745.5,
+            "p_raw": 1.486663872841931e-10,
+            "diff_med": -877.5,
+            "p_holm": 4.757324393094179e-09
+          },
+          {
+            "pair": "Октябрьский vs Фрунзенский",
+            "u": 5477.5,
+            "p_raw": 2.339379400140214e-09,
+            "diff_med": -712.5,
+            "p_holm": 7.252076140434663e-08
+          },
+          {
+            "pair": "Заводской vs Центральный",
+            "u": 142.5,
+            "p_raw": 9.6686191920775e-09,
+            "diff_med": -1369.0,
+            "p_holm": 2.90058575762325e-07
+          },
+          {
+            "pair": "Советский vs Центральный",
+            "u": 767.0,
+            "p_raw": 5.318366958807089e-06,
+            "diff_med": -995.0,
+            "p_holm": 0.00015423264180540558
+          },
+          {
+            "pair": "Партизанский vs Центральный",
+            "u": 233.0,
+            "p_raw": 7.256396959763398e-06,
+            "diff_med": -989.0,
+            "p_holm": 0.00020317911487337514
+          },
+          {
+            "pair": "Ленинский vs Центральный",
+            "u": 268.5,
+            "p_raw": 7.922299595568765e-06,
+            "diff_med": -1224.0,
+            "p_holm": 0.00021390208908035664
+          }
+        ]
+      },
+      "H2_house_type": {
+        "n": 482,
+        "medians": {
+          "Блок-комнаты": 2232.0,
+          "Каркасно-блочный": 2282.0,
+          "Кирпичный": 2457.0,
+          "Монолитный": 2283.5,
+          "Панельный": 2204.0,
+          "Силикатные блоки": 2151.0
+        },
+        "counts": {
+          "Блок-комнаты": 10,
+          "Каркасно-блочный": 212,
+          "Кирпичный": 77,
+          "Монолитный": 52,
+          "Панельный": 115,
+          "Силикатные блоки": 16
+        },
+        "kruskal_H": 12.863,
+        "kruskal_p": 0.024700650718925157,
+        "epsilon_sq": 0.0165,
+        "pairwise_holm": [
+          {
+            "pair": "Кирпичный vs Панельный",
+            "med_a": 2457.0,
+            "med_b": 2204.0,
+            "p_raw": 0.00013575618306620234,
+            "p_holm": 0.002036342745993035
+          },
+          {
+            "pair": "Кирпичный vs Силикатные блоки",
+            "med_a": 2457.0,
+            "med_b": 2151.0,
+            "p_raw": 0.008631628760131278,
+            "p_holm": 0.12084280264183789
+          },
+          {
+            "pair": "Каркасно-блочный vs Кирпичный",
+            "med_a": 2282.0,
+            "med_b": 2457.0,
+            "p_raw": 0.06564385307372529,
+            "p_holm": 0.8533700899584288
+          },
+          {
+            "pair": "Блок-комнаты vs Каркасно-блочный",
+            "med_a": 2232.0,
+            "med_b": 2282.0,
+            "p_raw": 0.6482889642493774,
+            "p_holm": 1.0
+          },
+          {
+            "pair": "Блок-комнаты vs Кирпичный",
+            "med_a": 2232.0,
+            "med_b": 2457.0,
+            "p_raw": 0.49312040535113666,
+            "p_holm": 1.0
+          },
+          {
+            "pair": "Блок-комнаты vs Монолитный",
+            "med_a": 2232.0,
+            "med_b": 2283.5,
+            "p_raw": 0.7665049631116472,
+            "p_holm": 1.0
+          },
+          {
+            "pair": "Блок-комнаты vs Панельный",
+            "med_a": 2232.0,
+            "med_b": 2204.0,
+            "p_raw": 0.20588241914488925,
+            "p_holm": 1.0
+          },
+          {
+            "pair": "Блок-комнаты vs Силикатные блоки",
+            "med_a": 2232.0,
+            "med_b": 2151.0,
+            "p_raw": 0.16251203737781206,
+            "p_holm": 1.0
+          },
+          {
+            "pair": "Каркасно-блочный vs Монолитный",
+            "med_a": 2282.0,
+            "med_b": 2283.5,
+            "p_raw": 0.3561667983752783,
+            "p_holm": 1.0
+          },
+          {
+            "pair": "Каркасно-блочный vs Панельный",
+            "med_a": 2282.0,
+            "med_b": 2204.0,
+            "p_raw": 0.24670422228877975,
+            "p_holm": 1.0
+          },
+          {
+            "pair": "Каркасно-блочный vs Силикатные блоки",
+            "med_a": 2282.0,
+            "med_b": 2151.0,
+            "p_raw": 0.14194336375845648,
+            "p_holm": 1.0
+          },
+          {
+            "pair": "Кирпичный vs Монолитный",
+            "med_a": 2457.0,
+            "med_b": 2283.5,
+            "p_raw": 0.2788757526061061,
+            "p_holm": 1.0
+          },
+          {
+            "pair": "Монолитный vs Панельный",
+            "med_a": 2283.5,
+            "med_b": 2204.0,
+            "p_raw": 0.4647757764333832,
+            "p_holm": 1.0
+          },
+          {
+            "pair": "Монолитный vs Силикатные блоки",
+            "med_a": 2283.5,
+            "med_b": 2151.0,
+            "p_raw": 0.13238371516292965,
+            "p_holm": 1.0
+          },
+          {
+            "pair": "Панельный vs Силикатные блоки",
+            "med_a": 2204.0,
+            "med_b": 2151.0,
+            "p_raw": 0.26977873155278564,
+            "p_holm": 1.0
+          }
+        ]
+      },
+      "H3_repair_and_era": {
+        "repair_n": 524,
+        "repair_medians": {
+          "без отделки": 1614.0,
+          "нормальный": 2196.0,
+          "строительная отделка": 2237.5,
+          "хороший": 2833.5
+        },
+        "repair_counts": {
+          "без отделки": 146,
+          "нормальный": 76,
+          "строительная отделка": 22,
+          "хороший": 280
+        },
+        "repair_kruskal_H": 208.262,
+        "repair_kruskal_p": 6.916389531868633e-45,
+        "repair_epsilon_sq": 0.3947,
+        "repair_pairwise_holm": [
+          {
+            "pair": "без отделки vs хороший",
+            "med_a": 1614.0,
+            "med_b": 2833.5,
+            "p_raw": 9.481027339275978e-41,
+            "p_holm": 5.688616403565587e-40
+          },
+          {
+            "pair": "нормальный vs хороший",
+            "med_a": 2196.0,
+            "med_b": 2833.5,
+            "p_raw": 1.1801198479304782e-13,
+            "p_holm": 5.90059923965239e-13
+          },
+          {
+            "pair": "без отделки vs нормальный",
+            "med_a": 1614.0,
+            "med_b": 2196.0,
+            "p_raw": 1.9304335492243286e-09,
+            "p_holm": 7.721734196897314e-09
+          },
+          {
+            "pair": "без отделки vs строительная отделка",
+            "med_a": 1614.0,
+            "med_b": 2237.5,
+            "p_raw": 8.083019351398582e-05,
+            "p_holm": 0.0002424905805419575
+          },
+          {
+            "pair": "строительная отделка vs хороший",
+            "med_a": 2237.5,
+            "med_b": 2833.5,
+            "p_raw": 0.00021824650749166326,
+            "p_holm": 0.0004364930149833265
+          },
+          {
+            "pair": "нормальный vs строительная отделка",
+            "med_a": 2196.0,
+            "med_b": 2237.5,
+            "p_raw": 0.7754621937331617,
+            "p_holm": 0.7754621937331617
+          }
+        ],
+        "new_vs_old_all": {
+          "n_new": 340,
+          "med_new": 1714.5,
+          "n_old": 318,
+          "med_old": 2383.0,
+          "mw_U": 31766.0,
+          "mw_p": 5.727495147498446e-20,
+          "rank_biserial_r": 0.4124,
+          "welch_log_t": -9.523,
+          "welch_log_p": 4.1557132634440504e-20
+        },
+        "new_vs_old_excl_minsk_world": {
+          "n_new": 67,
+          "med_new": 3125.0,
+          "n_old": 315,
+          "med_old": 2373.0,
+          "mw_U": 14339.0,
+          "mw_p": 3.969563666584124e-06,
+          "rank_biserial_r": -0.3588
+        }
+      },
+      "H4_rooms_and_area": {
+        "rooms_kruskal_H": 175.633,
+        "rooms_kruskal_p": 6.462174943135058e-37,
+        "rooms_epsilon_sq": 0.2628,
+        "spearman_rooms_vs_price_m2": {
+          "rho": 0.4052,
+          "p": 2.132664766782866e-27
+        },
+        "spearman_area_vs_price_m2": {
+          "rho": 0.0598,
+          "p": 0.12536245073069205
+        },
+        "kendall_area_vs_price_m2": {
+          "tau": 0.0287,
+          "p": 0.27222039455053115
+        },
+        "spearman_area_vs_price_usd": {
+          "rho": 0.7206,
+          "p": 2.0537166581215744e-106
+        }
+      },
+      "H5_location_and_categoricals": {
+        "spearman_dist_center_vs_price_m2": {
+          "rho": -0.017,
+          "p": 0.6626155284004036
+        },
+        "spearman_dist_metro_vs_price_m2": {
+          "rho": 0.0546,
+          "p": 0.16206336169201763
+        },
+        "metro_1km": {
+          "n_near": 393,
+          "med_near": 2188.0,
+          "n_far": 265,
+          "med_far": 2271.0,
+          "mw_U": 48813.5,
+          "mw_p": 0.17301323167045246,
+          "rank_biserial_r": 0.0626,
+          "welch_log_t": -1.032,
+          "welch_log_p": 0.3024517168532522
+        },
+        "furniture": {
+          "n_yes": 141,
+          "med_yes": 2864.0,
+          "n_no": 517,
+          "med_no": 2071.0,
+          "mw_p": 6.701040781803031e-24,
+          "rank_biserial_r": -0.5534
+        },
+        "chi2_district_x_repair": {
+          "chi2": 271.22,
+          "dof": 32,
+          "p": 1.056639471904672e-39,
+          "cramers_v": 0.358
+        }
+      }
+    },
+    "simpsons_paradox_non_minsk_world": {
+      "n": 382,
+      "spearman_with_price_m2": {
+        "dist_center_km": {
+          "rho": -0.3145,
+          "p": 3.2345995686218146e-10
+        },
+        "dist_metro_m": {
+          "rho": -0.2397,
+          "p": 2.148554126484286e-06
+        },
+        "rooms": {
+          "rho": -0.1633,
+          "p": 0.0013602002983927114
+        },
+        "area_total": {
+          "rho": 0.0211,
+          "p": 0.6813669687634467
+        },
+        "house_age": {
+          "rho": -0.2861,
+          "p": 1.2450735805607825e-08
+        }
+      },
+      "metro_1km": {
+        "n_near": 158,
+        "med_near": 2801.0,
+        "n_far": 224,
+        "med_far": 2308.5,
+        "mw_p": 1.9631229092054538e-10,
+        "rank_biserial_r": -0.3823
+      }
+    }
+  },
+  "regression": {
+    "pearson_with_price_usd": {
+      "price_usd": 1.0,
+      "price_per_m2_usd": 0.6456,
+      "area_total": 0.7322,
+      "rooms": 0.6778,
+      "storey": 0.0977,
+      "house_age": 0.1028,
+      "dist_center_km": -0.0118,
+      "dist_metro_m": 0.1346,
+      "is_new_build": -0.3367,
+      "is_minsk_world": -0.4845
+    },
+    "spearman_with_price_m2": {
+      "price_usd": 0.6964,
+      "price_per_m2_usd": 1.0,
+      "area_total": 0.0598,
+      "rooms": 0.4052,
+      "storey": 0.0517,
+      "house_age": 0.4974,
+      "dist_center_km": -0.017,
+      "dist_metro_m": 0.0546,
+      "is_new_build": -0.357,
+      "is_minsk_world": -0.5208
+    },
+    "pairwise_ols_price_area": {
+      "intercept": 7403.06,
+      "slope_area": 2230.61,
+      "r2": 0.5361,
+      "rmse_usd": 67062.8,
+      "f_p": 1.6138092081112737e-111
+    },
+    "multiple_ols_linear": {
+      "r2": 0.7904,
+      "r2_adj": 0.7807,
+      "f_stat": 81.65,
+      "f_p": 1.0820997969605497e-191,
+      "rmse_usd": 45081.4,
+      "mae_usd": 28211.1,
+      "mape_pct": 18.53
+    },
+    "hedonic_ols_log": {
+      "r2": 0.8632,
+      "r2_adj": 0.8569,
+      "f_stat": 136.68,
+      "f_p": 2.067323047083403e-249,
+      "aic": -203.61,
+      "bic": -68.93,
+      "smearing_factor": 1.0206,
+      "usd_r2_backtrans": 0.8144,
+      "usd_rmse_backtrans": 42425.6,
+      "usd_mae_backtrans": 25615.1,
+      "usd_mape_backtrans_pct": 16.03,
+      "diagnostics": {
+        "breusch_pagan_LM": 92.583,
+        "breusch_pagan_p": 1.4499937526446778e-08,
+        "white_LM": 504.246,
+        "white_p": 6.553488896632657e-10,
+        "durbin_watson": 1.659,
+        "breusch_godfrey_lag1_LM": 8.739,
+        "breusch_godfrey_lag1_p": 0.003115466086409118,
+        "shapiro_resid_W": 0.9767,
+        "shapiro_resid_p": 9.749770668858024e-09,
+        "max_vif": 14.753,
+        "max_vif_feature": "dist_Октябрьский",
+        "n_cooks_gt_4_over_n": 42
+      },
+      "vif_top10": [
+        {
+          "feature": "dist_Октябрьский",
+          "vif": 14.753
+        },
+        {
+          "feature": "is_minsk_world",
+          "vif": 8.388
+        },
+        {
+          "feature": "house_age",
+          "vif": 4.4
+        },
+        {
+          "feature": "dist_Центральный",
+          "vif": 4.193
+        },
+        {
+          "feature": "dist_Советский",
+          "vif": 3.979
+        },
+        {
+          "feature": "ht_Каркасно-блочный",
+          "vif": 3.962
+        },
+        {
+          "feature": "dist_Фрунзенский",
+          "vif": 3.769
+        },
+        {
+          "feature": "rep_хороший",
+          "vif": 3.518
+        },
+        {
+          "feature": "rooms",
+          "vif": 3.372
+        },
+        {
+          "feature": "dist_metro_m",
+          "vif": 3.37
+        }
+      ],
+      "coefficients_hc3": [
+        {
+          "feature": "const",
+          "coef": 9.4426,
+          "se_ols": 0.1566,
+          "se_hc3": 0.205,
+          "t_hc3": 46.051,
+          "p_hc3": 1.7042186152790227e-203,
+          "pct_effect": null
+        },
+        {
+          "feature": "log_area",
+          "coef": 0.5161,
+          "se_ols": 0.0346,
+          "se_hc3": 0.0451,
+          "t_hc3": 11.438,
+          "p_hc3": 1.1868305592246199e-27,
+          "pct_effect": 67.55
+        },
+        {
+          "feature": "rooms",
+          "coef": 0.1159,
+          "se_ols": 0.0137,
+          "se_hc3": 0.0157,
+          "t_hc3": 7.394,
+          "p_hc3": 4.574401317287776e-13,
+          "pct_effect": 12.29
+        },
+        {
+          "feature": "house_age",
+          "coef": -0.0039,
+          "se_ols": 0.0007,
+          "se_hc3": 0.0009,
+          "t_hc3": -4.533,
+          "p_hc3": 6.974632657893943e-06,
+          "pct_effect": -0.39
+        },
+        {
+          "feature": "dist_center_km",
+          "coef": -0.0305,
+          "se_ols": 0.0066,
+          "se_hc3": 0.0072,
+          "t_hc3": -4.22,
+          "p_hc3": 2.805500743981865e-05,
+          "pct_effect": -3.0
+        },
+        {
+          "feature": "dist_metro_m",
+          "coef": -0.0,
+          "se_ols": 0.0,
+          "se_hc3": 0.0,
+          "t_hc3": -2.893,
+          "p_hc3": 0.003951707817107847,
+          "pct_effect": -0.0
+        },
+        {
+          "feature": "floor_ratio_imp",
+          "coef": -0.0115,
+          "se_ols": 0.0294,
+          "se_hc3": 0.0285,
+          "t_hc3": -0.403,
+          "p_hc3": 0.6874353148099631,
+          "pct_effect": -1.14
+        },
+        {
+          "feature": "is_first_floor",
+          "coef": -0.0565,
+          "se_ols": 0.0331,
+          "se_hc3": 0.0395,
+          "t_hc3": -1.429,
+          "p_hc3": 0.15350456265580462,
+          "pct_effect": -5.49
+        },
+        {
+          "feature": "is_minsk_world",
+          "coef": -0.285,
+          "se_ols": 0.0464,
+          "se_hc3": 0.0513,
+          "t_hc3": -5.556,
+          "p_hc3": 4.086845821143116e-08,
+          "pct_effect": -24.8
+        },
+        {
+          "feature": "furn_yes",
+          "coef": 0.0557,
+          "se_ols": 0.0229,
+          "se_hc3": 0.0258,
+          "t_hc3": 2.159,
+          "p_hc3": 0.031199756553166945,
+          "pct_effect": 5.73
+        },
+        {
+          "feature": "balcony_yes",
+          "coef": 0.0453,
+          "se_ols": 0.0265,
+          "se_hc3": 0.0302,
+          "t_hc3": 1.499,
+          "p_hc3": 0.13425150741546857,
+          "pct_effect": 4.64
+        },
+        {
+          "feature": "dist_Ленинский",
+          "coef": 0.0637,
+          "se_ols": 0.0618,
+          "se_hc3": 0.0683,
+          "t_hc3": 0.933,
+          "p_hc3": 0.3511328615900635,
+          "pct_effect": 6.58
+        },
+        {
+          "feature": "dist_Московский",
+          "coef": 0.1159,
+          "se_ols": 0.0546,
+          "se_hc3": 0.0511,
+          "t_hc3": 2.268,
+          "p_hc3": 0.02367743534586425,
+          "pct_effect": 12.29
+        },
+        {
+          "feature": "dist_Октябрьский",
+          "coef": -0.0489,
+          "se_ols": 0.0609,
+          "se_hc3": 0.0608,
+          "t_hc3": -0.805,
+          "p_hc3": 0.4212610382522694,
+          "pct_effect": -4.77
+        },
+        {
+          "feature": "dist_Партизанский",
+          "coef": 0.0425,
+          "se_ols": 0.064,
+          "se_hc3": 0.0616,
+          "t_hc3": 0.69,
+          "p_hc3": 0.49066544961951164,
+          "pct_effect": 4.34
+        },
+        {
+          "feature": "dist_Первомайский",
+          "coef": 0.147,
+          "se_ols": 0.0533,
+          "se_hc3": 0.0515,
+          "t_hc3": 2.853,
+          "p_hc3": 0.004469424013660306,
+          "pct_effect": 15.83
+        },
+        {
+          "feature": "dist_Советский",
+          "coef": 0.1291,
+          "se_ols": 0.0574,
+          "se_hc3": 0.0562,
+          "t_hc3": 2.295,
+          "p_hc3": 0.022077084364094005,
+          "pct_effect": 13.78
+        },
+        {
+          "feature": "dist_Фрунзенский",
+          "coef": 0.0079,
+          "se_ols": 0.0507,
+          "se_hc3": 0.0452,
+          "t_hc3": 0.175,
+          "p_hc3": 0.8609960993835718,
+          "pct_effect": 0.79
+        },
+        {
+          "feature": "dist_Центральный",
+          "coef": 0.2806,
+          "se_ols": 0.0575,
+          "se_hc3": 0.0655,
+          "t_hc3": 4.287,
+          "p_hc3": 2.0993904830060206e-05,
+          "pct_effect": 32.4
+        },
+        {
+          "feature": "ht_Блок-комнаты",
+          "coef": 0.2064,
+          "se_ols": 0.069,
+          "se_hc3": 0.0554,
+          "t_hc3": 3.727,
+          "p_hc3": 0.0002110846162940578,
+          "pct_effect": 22.92
+        },
+        {
+          "feature": "ht_Каркасно-блочный",
+          "coef": 0.1804,
+          "se_ols": 0.0337,
+          "se_hc3": 0.0332,
+          "t_hc3": 5.426,
+          "p_hc3": 8.227766857218549e-08,
+          "pct_effect": 19.76
+        },
+        {
+          "feature": "ht_Кирпичный",
+          "coef": 0.0952,
+          "se_ols": 0.0352,
+          "se_hc3": 0.0375,
+          "t_hc3": 2.539,
+          "p_hc3": 0.011367821311722768,
+          "pct_effect": 9.99
+        },
+        {
+          "feature": "ht_Монолитный",
+          "coef": 0.2034,
+          "se_ols": 0.0425,
+          "se_hc3": 0.0418,
+          "t_hc3": 4.864,
+          "p_hc3": 1.4587736503594524e-06,
+          "pct_effect": 22.55
+        },
+        {
+          "feature": "ht_Не указано",
+          "coef": 0.1105,
+          "se_ols": 0.0324,
+          "se_hc3": 0.031,
+          "t_hc3": 3.57,
+          "p_hc3": 0.00038496172782385535,
+          "pct_effect": 11.69
+        },
+        {
+          "feature": "ht_Силикатные блоки",
+          "coef": 0.0256,
+          "se_ols": 0.0573,
+          "se_hc3": 0.1019,
+          "t_hc3": 0.251,
+          "p_hc3": 0.801512160704482,
+          "pct_effect": 2.59
+        },
+        {
+          "feature": "rep_Не указано",
+          "coef": 0.0594,
+          "se_ols": 0.0306,
+          "se_hc3": 0.0369,
+          "t_hc3": 1.607,
+          "p_hc3": 0.10852422770862717,
+          "pct_effect": 6.12
+        },
+        {
+          "feature": "rep_нормальный",
+          "coef": 0.1516,
+          "se_ols": 0.039,
+          "se_hc3": 0.0421,
+          "t_hc3": 3.603,
+          "p_hc3": 0.00033963790684531195,
+          "pct_effect": 16.37
+        },
+        {
+          "feature": "rep_плохое состояние",
+          "coef": 0.1142,
+          "se_ols": 0.0983,
+          "se_hc3": 0.0676,
+          "t_hc3": 1.69,
+          "p_hc3": 0.09146460909732333,
+          "pct_effect": 12.1
+        },
+        {
+          "feature": "rep_строительная отделка",
+          "coef": 0.124,
+          "se_ols": 0.0505,
+          "se_hc3": 0.0547,
+          "t_hc3": 2.267,
+          "p_hc3": 0.023751695718394465,
+          "pct_effect": 13.21
+        },
+        {
+          "feature": "rep_хороший",
+          "coef": 0.3349,
+          "se_ols": 0.03,
+          "se_hc3": 0.0369,
+          "t_hc3": 9.08,
+          "p_hc3": 1.3901713651558366e-18,
+          "pct_effect": 39.78
+        }
+      ]
+    }
+  },
+  "multivariate": {
+    "pca": {
+      "features": [
+        "area_total",
+        "rooms",
+        "storey",
+        "storeys_imp",
+        "house_age",
+        "dist_center_km",
+        "dist_metro_m"
+      ],
+      "kmo": 0.492,
+      "bartlett_chi2": 1292.83,
+      "bartlett_df": 21,
+      "bartlett_p": 8.26445602386457e-261,
+      "eigenvalues": [
+        2.2153,
+        1.6226,
+        1.3699,
+        0.7063,
+        0.4804,
+        0.4137,
+        0.2024
+      ],
+      "explained_variance_pct": [
+        31.6,
+        23.14,
+        19.54,
+        10.08,
+        6.85,
+        5.9,
+        2.89
+      ],
+      "cumulative_variance_pct": [
+        31.6,
+        54.74,
+        74.28,
+        84.36,
+        91.21,
+        97.11,
+        100.0
+      ],
+      "n_kaiser_gt_1": 3,
+      "loadings_pc1_pc3": [
+        {
+          "feature": "area_total",
+          "PC1": -0.4728,
+          "PC2": 0.6383,
+          "PC3": -0.4229
+        },
+        {
+          "feature": "rooms",
+          "PC1": -0.64,
+          "PC2": 0.5518,
+          "PC3": -0.4013
+        },
+        {
+          "feature": "storey",
+          "PC1": 0.6177,
+          "PC2": 0.5277,
+          "PC3": -0.0731
+        },
+        {
+          "feature": "storeys_imp",
+          "PC1": 0.675,
+          "PC2": 0.546,
+          "PC3": -0.0176
+        },
+        {
+          "feature": "house_age",
+          "PC1": -0.6244,
+          "PC2": -0.3575,
+          "PC3": -0.2716
+        },
+        {
+          "feature": "dist_center_km",
+          "PC1": -0.3504,
+          "PC2": 0.3476,
+          "PC3": 0.7205
+        },
+        {
+          "feature": "dist_metro_m",
+          "PC1": -0.4822,
+          "PC2": 0.2924,
+          "PC3": 0.6569
+        }
+      ]
+    },
+    "clustering": {
+      "features": [
+        "area_total",
+        "rooms",
+        "house_age",
+        "dist_center_km",
+        "dist_metro_m",
+        "storeys_imp",
+        "price_per_m2_usd"
+      ],
+      "k_search": [
+        {
+          "k": 2,
+          "inertia": 3596.4,
+          "silhouette": 0.2645,
+          "calinski_harabasz": 184.15
+        },
+        {
+          "k": 3,
+          "inertia": 2966.7,
+          "silhouette": 0.2936,
+          "calinski_harabasz": 180.97
+        },
+        {
+          "k": 4,
+          "inertia": 2387.1,
+          "silhouette": 0.3286,
+          "calinski_harabasz": 202.64
+        },
+        {
+          "k": 5,
+          "inertia": 2024.0,
+          "silhouette": 0.3505,
+          "calinski_harabasz": 208.26
+        },
+        {
+          "k": 6,
+          "inertia": 1814.6,
+          "silhouette": 0.3582,
+          "calinski_harabasz": 200.6
+        },
+        {
+          "k": 7,
+          "inertia": 1675.2,
+          "silhouette": 0.35,
+          "calinski_harabasz": 189.81
+        }
+      ],
+      "chosen_k": 6,
+      "chosen_silhouette": 0.3582,
+      "ari_kmeans_vs_ward": 0.8194,
+      "kruskal_price_H": 411.18,
+      "kruskal_price_p": 1.1526515101029059e-86,
+      "profiles": {
+        "0": {
+          "n": 105,
+          "share_pct": 16.0,
+          "median_price_usd": 124057.0,
+          "median_price_m2": 2395.0,
+          "median_area": 55.9,
+          "median_rooms": 2.0,
+          "median_building_year": 1965,
+          "median_storeys": 5.0,
+          "median_dist_center_km": 3.48,
+          "median_dist_metro_m": 762.0,
+          "share_minsk_world_pct": 0.0,
+          "top_district": "Фрунзенский"
+        },
+        "1": {
+          "n": 226,
+          "share_pct": 34.3,
+          "median_price_usd": 71940.0,
+          "median_price_m2": 1555.0,
+          "median_area": 46.0,
+          "median_rooms": 1.0,
+          "median_building_year": 2027,
+          "median_storeys": 10.0,
+          "median_dist_center_km": 4.3,
+          "median_dist_metro_m": 629.0,
+          "share_minsk_world_pct": 97.3,
+          "top_district": "Октябрьский"
+        },
+        "2": {
+          "n": 39,
+          "share_pct": 5.9,
+          "median_price_usd": 307331.0,
+          "median_price_m2": 2281.0,
+          "median_area": 130.4,
+          "median_rooms": 4.0,
+          "median_building_year": 2006,
+          "median_storeys": 9.0,
+          "median_dist_center_km": 5.68,
+          "median_dist_metro_m": 903.0,
+          "share_minsk_world_pct": 0.0,
+          "top_district": "Первомайский"
+        },
+        "3": {
+          "n": 118,
+          "share_pct": 17.9,
+          "median_price_usd": 123376.0,
+          "median_price_m2": 2206.0,
+          "median_area": 57.5,
+          "median_rooms": 2.0,
+          "median_building_year": 1993,
+          "median_storeys": 9.0,
+          "median_dist_center_km": 7.94,
+          "median_dist_metro_m": 2000.0,
+          "share_minsk_world_pct": 0.0,
+          "top_district": "Фрунзенский"
+        },
+        "4": {
+          "n": 125,
+          "share_pct": 19.0,
+          "median_price_usd": 170000.0,
+          "median_price_m2": 3220.0,
+          "median_area": 60.3,
+          "median_rooms": 2.0,
+          "median_building_year": 2021,
+          "median_storeys": 21.0,
+          "median_dist_center_km": 4.2,
+          "median_dist_metro_m": 638.0,
+          "share_minsk_world_pct": 44.8,
+          "top_district": "Октябрьский"
+        },
+        "5": {
+          "n": 45,
+          "share_pct": 6.8,
+          "median_price_usd": 215032.0,
+          "median_price_m2": 3275.0,
+          "median_area": 66.7,
+          "median_rooms": 2.0,
+          "median_building_year": 2023,
+          "median_storeys": 9.0,
+          "median_dist_center_km": 6.77,
+          "median_dist_metro_m": 3998.0,
+          "share_minsk_world_pct": 0.0,
+          "top_district": "Центральный"
+        }
+      }
+    }
+  },
+  "ml": {
+    "n_train": 526,
+    "n_test": 132,
+    "n_raw_features": 25,
+    "n_encoded_features": 45,
+    "models": {
+      "Ridge (log-target)": {
+        "cv_r2_mean": 0.7269,
+        "cv_r2_std": 0.1595,
+        "cv_rmse": 49665.1,
+        "cv_mae": 24903.9,
+        "test_r2": 0.752,
+        "test_rmse": 47111.4,
+        "test_mae": 25561.1,
+        "test_mape_pct": 14.57
+      },
+      "Lasso (log-target)": {
+        "cv_r2_mean": 0.7491,
+        "cv_r2_std": 0.1335,
+        "cv_rmse": 47969.0,
+        "cv_mae": 24644.2,
+        "test_r2": 0.7408,
+        "test_rmse": 48167.8,
+        "test_mae": 25498.6,
+        "test_mape_pct": 14.38
+      },
+      "RandomForest": {
+        "cv_r2_mean": 0.8139,
+        "cv_r2_std": 0.0605,
+        "cv_rmse": 40575.3,
+        "cv_mae": 23156.9,
+        "test_r2": 0.76,
+        "test_rmse": 46346.1,
+        "test_mae": 23723.7,
+        "test_mape_pct": 13.0
+      },
+      "GradientBoosting (log-target)": {
+        "cv_r2_mean": 0.8562,
+        "cv_r2_std": 0.0417,
+        "cv_rmse": 35909.2,
+        "cv_mae": 20184.7,
+        "test_r2": 0.793,
+        "test_rmse": 43044.9,
+        "test_mae": 21547.2,
+        "test_mape_pct": 11.42
+      },
+      "GradientBoosting (linear)": {
+        "cv_r2_mean": 0.8512,
+        "cv_r2_std": 0.0581,
+        "cv_rmse": 36014.6,
+        "cv_mae": 21159.7,
+        "test_r2": 0.7874,
+        "test_rmse": 43620.9,
+        "test_mae": 22764.5,
+        "test_mape_pct": 12.63
+      }
+    },
+    "best_overall_model": "GradientBoosting (log-target)",
+    "feature_selection": {
+      "lasso_alpha": 0.00177,
+      "lasso_n_selected": 26,
+      "lasso_n_zeroed": 19,
+      "lasso_top15": [
+        {
+          "feature": "rooms",
+          "coef_log": 0.2284,
+          "abs_coef": 0.2284
+        },
+        {
+          "feature": "is_under_construction",
+          "coef_log": -0.1843,
+          "abs_coef": 0.1843
+        },
+        {
+          "feature": "district_Центральный",
+          "coef_log": 0.1802,
+          "abs_coef": 0.1802
+        },
+        {
+          "feature": "is_minsk_world",
+          "coef_log": -0.1343,
+          "abs_coef": 0.1343
+        },
+        {
+          "feature": "house_type_cat_Панельный",
+          "coef_log": -0.131,
+          "abs_coef": 0.131
+        },
+        {
+          "feature": "area_per_room",
+          "coef_log": 0.1244,
+          "abs_coef": 0.1244
+        },
+        {
+          "feature": "district_Октябрьский",
+          "coef_log": -0.1066,
+          "abs_coef": 0.1066
+        },
+        {
+          "feature": "house_age",
+          "coef_log": -0.0983,
+          "abs_coef": 0.0983
+        },
+        {
+          "feature": "repair_ord",
+          "coef_log": 0.0943,
+          "abs_coef": 0.0943
+        },
+        {
+          "feature": "area_living",
+          "coef_log": 0.0865,
+          "abs_coef": 0.0865
+        },
+        {
+          "feature": "dist_center_km",
+          "coef_log": -0.0783,
+          "abs_coef": 0.0783
+        },
+        {
+          "feature": "balcony_cat_Нет",
+          "coef_log": 0.066,
+          "abs_coef": 0.066
+        },
+        {
+          "feature": "district_Первомайский",
+          "coef_log": 0.0594,
+          "abs_coef": 0.0594
+        },
+        {
+          "feature": "metro_line_cat_2",
+          "coef_log": -0.0519,
+          "abs_coef": 0.0519
+        },
+        {
+          "feature": "near_metro_1km",
+          "coef_log": 0.0485,
+          "abs_coef": 0.0485
+        }
+      ],
+      "lasso_zeroed_sample": [
+        "area_total",
+        "living_share",
+        "floor_ratio",
+        "dist_metro_m",
+        "district_Заводской",
+        "district_Ленинский",
+        "district_Московский",
+        "district_Партизанский",
+        "district_Советский",
+        "district_Фрунзенский",
+        "house_type_cat_Блок-комнаты",
+        "house_type_cat_Кирпичный",
+        "house_type_cat_Не указано",
+        "house_type_cat_Силикатные блоки",
+        "balcony_cat_Есть",
+        "balcony_cat_Лоджия",
+        "balcony_cat_Не указано",
+        "metro_line_cat_-1",
+        "metro_line_cat_3"
+      ],
+      "permutation_top15": [
+        {
+          "feature": "area_total",
+          "perm_r2_drop": 0.3329,
+          "perm_std": 0.0557
+        },
+        {
+          "feature": "rooms",
+          "perm_r2_drop": 0.1411,
+          "perm_std": 0.0479
+        },
+        {
+          "feature": "district",
+          "perm_r2_drop": 0.0663,
+          "perm_std": 0.0198
+        },
+        {
+          "feature": "house_age",
+          "perm_r2_drop": 0.0528,
+          "perm_std": 0.0322
+        },
+        {
+          "feature": "area_living",
+          "perm_r2_drop": 0.0418,
+          "perm_std": 0.0222
+        },
+        {
+          "feature": "repair_ord",
+          "perm_r2_drop": 0.0241,
+          "perm_std": 0.0087
+        },
+        {
+          "feature": "area_per_room",
+          "perm_r2_drop": 0.0215,
+          "perm_std": 0.0175
+        },
+        {
+          "feature": "furniture_bin",
+          "perm_r2_drop": 0.0152,
+          "perm_std": 0.0055
+        },
+        {
+          "feature": "is_under_construction",
+          "perm_r2_drop": 0.0078,
+          "perm_std": 0.0068
+        },
+        {
+          "feature": "storeys",
+          "perm_r2_drop": 0.0054,
+          "perm_std": 0.0108
+        },
+        {
+          "feature": "house_type_cat",
+          "perm_r2_drop": 0.0052,
+          "perm_std": 0.0104
+        },
+        {
+          "feature": "metro_line_cat",
+          "perm_r2_drop": 0.005,
+          "perm_std": 0.0053
+        },
+        {
+          "feature": "is_minsk_world",
+          "perm_r2_drop": 0.0044,
+          "perm_std": 0.0082
+        },
+        {
+          "feature": "dist_metro_m",
+          "perm_r2_drop": 0.0032,
+          "perm_std": 0.0101
+        },
+        {
+          "feature": "has_video",
+          "perm_r2_drop": 0.0022,
+          "perm_std": 0.001
+        }
+      ],
+      "tree_mdi_top15": [
+        {
+          "feature": "area_total",
+          "mdi_importance": 0.453
+        },
+        {
+          "feature": "area_living",
+          "mdi_importance": 0.164
+        },
+        {
+          "feature": "district_Центральный",
+          "mdi_importance": 0.0754
+        },
+        {
+          "feature": "rooms",
+          "mdi_importance": 0.0737
+        },
+        {
+          "feature": "dist_center_km",
+          "mdi_importance": 0.0643
+        },
+        {
+          "feature": "house_age",
+          "mdi_importance": 0.0378
+        },
+        {
+          "feature": "area_per_room",
+          "mdi_importance": 0.0287
+        },
+        {
+          "feature": "storeys",
+          "mdi_importance": 0.025
+        },
+        {
+          "feature": "dist_metro_m",
+          "mdi_importance": 0.0156
+        },
+        {
+          "feature": "repair_ord",
+          "mdi_importance": 0.0105
+        },
+        {
+          "feature": "is_under_construction",
+          "mdi_importance": 0.0085
+        },
+        {
+          "feature": "metro_line_cat_1",
+          "mdi_importance": 0.0068
+        },
+        {
+          "feature": "furniture_bin",
+          "mdi_importance": 0.006
+        },
+        {
+          "feature": "living_share",
+          "mdi_importance": 0.0057
+        },
+        {
+          "feature": "floor_ratio",
+          "mdi_importance": 0.0054
+        }
+      ],
+      "shap_top15_usd": [
+        {
+          "feature": "area_total",
+          "mean_abs_shap_usd": 27432.9
+        },
+        {
+          "feature": "area_living",
+          "mean_abs_shap_usd": 14526.7
+        },
+        {
+          "feature": "rooms",
+          "mean_abs_shap_usd": 12460.4
+        },
+        {
+          "feature": "district_Центральный",
+          "mean_abs_shap_usd": 7504.1
+        },
+        {
+          "feature": "dist_center_km",
+          "mean_abs_shap_usd": 6878.6
+        },
+        {
+          "feature": "house_age",
+          "mean_abs_shap_usd": 6060.3
+        },
+        {
+          "feature": "repair_ord",
+          "mean_abs_shap_usd": 5660.0
+        },
+        {
+          "feature": "storeys",
+          "mean_abs_shap_usd": 4706.2
+        },
+        {
+          "feature": "is_under_construction",
+          "mean_abs_shap_usd": 4262.2
+        },
+        {
+          "feature": "metro_line_cat_1",
+          "mean_abs_shap_usd": 3811.7
+        },
+        {
+          "feature": "dist_metro_m",
+          "mean_abs_shap_usd": 3519.1
+        },
+        {
+          "feature": "area_per_room",
+          "mean_abs_shap_usd": 2880.1
+        },
+        {
+          "feature": "furniture_bin",
+          "mean_abs_shap_usd": 2487.2
+        },
+        {
+          "feature": "storey",
+          "mean_abs_shap_usd": 1353.3
+        },
+        {
+          "feature": "house_type_cat_Панельный",
+          "mean_abs_shap_usd": 1260.2
+        }
+      ]
+    }
+  },
+  "time_series": {
+    "weekly_dates": [
+      "2026-08-31/2026-09-06",
+      "2026-09-07/2026-09-13",
+      "2026-09-14/2026-09-20",
+      "2026-09-21/2026-09-27",
+      "2026-09-28/2026-10-04",
+      "2026-10-05/2026-10-11",
+      "2026-10-12/2026-10-18",
+      "2026-10-19/2026-10-25",
+      "2026-10-26/2026-11-01",
+      "2026-11-02/2026-11-08",
+      "2026-11-09/2026-11-15",
+      "2026-11-16/2026-11-22",
+      "2026-11-23/2026-11-29",
+      "2026-11-30/2026-12-06",
+      "2026-12-07/2026-12-13"
+    ],
+    "weekly_counts": [
+      8,
+      6,
+      12,
+      11,
+      15,
+      26,
+      13,
+      14,
+      27,
+      22,
+      30,
+      42,
+      53,
+      57,
+      71
+    ],
+    "weekly_share_okt_pct": [
+      25.0,
+      16.7,
+      0.0,
+      18.2,
+      26.7,
+      34.6,
+      15.4,
+      28.6,
+      37.0,
+      22.7,
+      46.7,
+      69.0,
+      43.4,
+      47.4,
+      69.0
+    ],
+    "corr_share_okt_vs_med_all": {
+      "spearman_rho": -0.2306,
+      "p": 0.408393031566612
+    },
+    "weekly_all": {
+      "label": "Недельная медиана $/м² (весь Минск, 15 нед.)",
+      "n_periods": 15,
+      "values": [
+        2156.5,
+        2195.5,
+        2261.0,
+        2161.0,
+        2901.0,
+        2630.0,
+        2483.0,
+        2496.0,
+        2290.0,
+        2662.5,
+        2262.0,
+        1751.0,
+        2277.0,
+        2276.0,
+        1751.0
+      ],
+      "r1": 0.1959,
+      "r2": 0.0147,
+      "r3": 0.2917,
+      "acf": [
+        1.0,
+        0.1959,
+        0.0147,
+        0.2917,
+        -0.1123,
+        -0.1315,
+        -0.2296
+      ],
+      "pacf": [
+        1.0,
+        0.1959,
+        -0.0246,
+        0.3055,
+        -0.2658,
+        -0.0253
+      ],
+      "ljung_box_p_lag1_3": [
+        0.4032,
+        0.7036,
+        0.4732
+      ],
+      "adf_stat": -0.775,
+      "adf_p": 0.8263,
+      "linear_trend": {
+        "intercept": 2473.87,
+        "slope": -21.29,
+        "slope_p": 0.2628,
+        "r2": 0.0953
+      },
+      "mann_kendall": {
+        "tau": -0.0574,
+        "p": 0.7662
+      },
+      "holdout_mape_pct": {
+        "linear_trend": 11.49,
+        "ses": 12.14,
+        "holt": 19.98
+      },
+      "ses_alpha": 0.364,
+      "forecast_3_holt": [
+        1837.4,
+        1730.0,
+        1622.7
+      ],
+      "forecast_3_ses": [
+        2059.7,
+        2059.7,
+        2059.7
+      ],
+      "forecast_3_ci95_lo": [
+        1213.7,
+        848.0,
+        542.4
+      ],
+      "forecast_3_ci95_hi": [
+        2461.1,
+        2612.1,
+        2702.9
+      ],
+      "ma3": [
+        null,
+        null,
+        2204.3,
+        2205.8,
+        2441.0,
+        2564.0,
+        2671.3,
+        2536.3,
+        2423.0,
+        2482.8,
+        2404.8,
+        2225.2,
+        2096.7,
+        2101.3,
+        2101.3
+      ],
+      "ses_fitted": [
+        2260.5,
+        2222.7,
+        2212.8,
+        2230.3,
+        2205.1,
+        2458.3,
+        2520.7,
+        2507.0,
+        2503.0,
+        2425.5,
+        2511.7,
+        2420.9,
+        2177.2,
+        2213.5,
+        2236.2
+      ],
+      "holt_fitted": [
+        2223.6,
+        2283.1,
+        2323.1,
+        2364.0,
+        2325.2,
+        2652.6,
+        2755.9,
+        2729.5,
+        2685.8,
+        2528.2,
+        2584.7,
+        2428.4,
+        2048.7,
+        2034.6,
+        2058.3
+      ]
+    },
+    "weekly_non_okt": {
+      "label": "Недельная медиана $/м² (без Октябрьского р-на, 15 нед.)",
+      "n_periods": 15,
+      "values": [
+        2156.5,
+        2208.0,
+        2261.0,
+        2258.0,
+        2813.0,
+        2483.0,
+        2483.0,
+        2633.5,
+        2494.0,
+        2795.0,
+        2297.0,
+        2355.0,
+        2383.5,
+        2440.0,
+        2282.0
+      ],
+      "r1": 0.173,
+      "r2": 0.1775,
+      "r3": 0.0191,
+      "acf": [
+        1.0,
+        0.173,
+        0.1775,
+        0.0191,
+        -0.1995,
+        -0.0012,
+        -0.3502
+      ],
+      "pacf": [
+        1.0,
+        0.173,
+        0.1522,
+        -0.0351,
+        -0.2369,
+        0.0722
+      ],
+      "ljung_box_p_lag1_3": [
+        0.4603,
+        0.559,
+        0.7599
+      ],
+      "adf_stat": -3.068,
+      "adf_p": 0.029,
+      "linear_trend": {
+        "intercept": 2355.46,
+        "slope": 8.42,
+        "slope_p": 0.5015,
+        "r2": 0.0355
+      },
+      "mann_kendall": {
+        "tau": 0.2105,
+        "p": 0.2757
+      },
+      "holdout_mape_pct": {
+        "linear_trend": 11.12,
+        "ses": 3.48,
+        "holt": 1.71
+      },
+      "ses_alpha": 0.408,
+      "forecast_3_holt": [
+        2260.5,
+        2207.2,
+        2154.0
+      ],
+      "forecast_3_ses": [
+        2367.2,
+        2367.2,
+        2367.2
+      ],
+      "forecast_3_ci95_lo": [
+        1856.9,
+        1636.5,
+        1455.0
+      ],
+      "forecast_3_ci95_hi": [
+        2664.0,
+        2777.9,
+        2852.9
+      ],
+      "ma3": [
+        null,
+        null,
+        2208.5,
+        2242.3,
+        2444.0,
+        2518.0,
+        2593.0,
+        2533.2,
+        2536.8,
+        2640.8,
+        2528.7,
+        2482.3,
+        2345.2,
+        2392.8,
+        2368.5
+      ],
+      "ses_fitted": [
+        2251.2,
+        2212.5,
+        2210.7,
+        2231.2,
+        2242.1,
+        2475.0,
+        2478.3,
+        2480.2,
+        2542.7,
+        2522.9,
+        2633.9,
+        2496.4,
+        2438.7,
+        2416.2,
+        2425.9
+      ],
+      "holt_fitted": [
+        2179.4,
+        2260.8,
+        2322.1,
+        2370.4,
+        2380.7,
+        2675.1,
+        2691.6,
+        2668.7,
+        2709.1,
+        2644.2,
+        2748.2,
+        2542.5,
+        2411.8,
+        2339.8,
+        2334.6
+      ]
+    },
+    "monthly_dates": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11",
+      "2026-12"
+    ],
+    "monthly_counts": [
+      4,
+      5,
+      47,
+      9,
+      38,
+      23,
+      40,
+      28,
+      43,
+      87,
+      151,
+      125
+    ],
+    "monthly_share_okt_pct": [
+      0.0,
+      0.0,
+      89.4,
+      33.3,
+      65.8,
+      21.7,
+      27.5,
+      10.7,
+      18.6,
+      29.9,
+      47.0,
+      60.8
+    ],
+    "monthly_all": {
+      "label": "Месячная медиана $/м² (весь Минск, 12 мес. 2026)",
+      "n_periods": 12,
+      "values": [
+        2506.5,
+        3182.0,
+        1558.0,
+        2445.0,
+        1659.5,
+        2389.0,
+        2246.0,
+        2385.5,
+        2315.0,
+        2551.0,
+        2277.0,
+        2121.0
+      ],
+      "r1": -0.384,
+      "r2": 0.252,
+      "r3": -0.3546,
+      "acf": [
+        1.0,
+        -0.384,
+        0.252,
+        -0.3546,
+        -0.0006,
+        -0.1272,
+        0.0461
+      ],
+      "pacf": [
+        1.0,
+        -0.384,
+        0.1226,
+        -0.2651,
+        -0.2801,
+        -0.1829
+      ],
+      "ljung_box_p_lag1_3": [
+        0.1334,
+        0.1902,
+        0.1291
+      ],
+      "adf_stat": -2.044,
+      "adf_p": 0.2675,
+      "linear_trend": {
+        "intercept": 2394.99,
+        "slope": -14.16,
+        "slope_p": 0.7049,
+        "r2": 0.015
+      },
+      "mann_kendall": {
+        "tau": -0.2121,
+        "p": 0.3807
+      },
+      "holdout_mape_pct": {
+        "linear_trend": 8.25,
+        "ses": 6.4,
+        "holt": 8.25
+      },
+      "ses_alpha": 0.0,
+      "forecast_3_holt": [
+        2210.9,
+        2196.8,
+        2182.6
+      ],
+      "forecast_3_ses": [
+        2303.0,
+        2303.0,
+        2303.0
+      ],
+      "forecast_3_ci95_lo": [
+        1359.4,
+        992.5,
+        707.7
+      ],
+      "forecast_3_ci95_hi": [
+        3062.5,
+        3401.0,
+        3657.5
+      ],
+      "ma3": [
+        null,
+        null,
+        2415.5,
+        2395.0,
+        1887.5,
+        2164.5,
+        2098.2,
+        2340.2,
+        2315.5,
+        2417.2,
+        2381.0,
+        2316.3
+      ],
+      "ses_fitted": [
+        2303.0,
+        2303.0,
+        2303.0,
+        2303.0,
+        2303.0,
+        2303.0,
+        2303.0,
+        2303.0,
+        2303.0,
+        2303.0,
+        2303.0,
+        2303.0
+      ],
+      "holt_fitted": [
+        2380.8,
+        2366.7,
+        2352.5,
+        2338.4,
+        2324.2,
+        2310.0,
+        2295.9,
+        2281.7,
+        2267.6,
+        2253.4,
+        2239.2,
+        2225.1
+      ]
+    },
+    "monthly_non_okt": {
+      "label": "Месячная медиана $/м² (без Октябрьского р-на, 12 мес. 2026)",
+      "n_periods": 12,
+      "values": [
+        2506.5,
+        3182.0,
+        2851.0,
+        2899.5,
+        2832.0,
+        2638.5,
+        2288.0,
+        2398.0,
+        2315.0,
+        2483.0,
+        2436.0,
+        2424.0
+      ],
+      "r1": 0.5126,
+      "r2": 0.379,
+      "r3": 0.1018,
+      "acf": [
+        1.0,
+        0.5126,
+        0.379,
+        0.1018,
+        -0.143,
+        -0.353,
+        -0.2835
+      ],
+      "pacf": [
+        1.0,
+        0.5126,
+        0.1577,
+        -0.1985,
+        -0.2616,
+        -0.2519
+      ],
+      "ljung_box_p_lag1_3": [
+        0.0451,
+        0.0402,
+        0.085
+      ],
+      "adf_stat": -2.491,
+      "adf_p": 0.1177,
+      "linear_trend": {
+        "intercept": 2940.2,
+        "slope": -51.65,
+        "slope_p": 0.0168,
+        "r2": 0.4509
+      },
+      "mann_kendall": {
+        "tau": -0.4848,
+        "p": 0.0311
+      },
+      "holdout_mape_pct": {
+        "linear_trend": 9.88,
+        "ses": 3.63,
+        "holt": 9.88
+      },
+      "ses_alpha": 0.555,
+      "forecast_3_holt": [
+        2268.7,
+        2217.1,
+        2165.4
+      ],
+      "forecast_3_ses": [
+        2428.7,
+        2428.7,
+        2428.7
+      ],
+      "forecast_3_ci95_lo": [
+        1846.2,
+        1619.6,
+        1433.6
+      ],
+      "forecast_3_ci95_hi": [
+        2691.2,
+        2814.6,
+        2897.2
+      ],
+      "ma3": [
+        null,
+        null,
+        2846.5,
+        2977.5,
+        2860.8,
+        2790.0,
+        2586.2,
+        2441.5,
+        2333.7,
+        2398.7,
+        2411.3,
+        2447.7
+      ],
+      "ses_fitted": [
+        2737.4,
+        2609.2,
+        2927.2,
+        2884.9,
+        2893.0,
+        2859.1,
+        2736.6,
+        2487.6,
+        2437.8,
+        2369.6,
+        2432.6,
+        2434.5
+      ],
+      "holt_fitted": [
+        2888.5,
+        2836.9,
+        2785.2,
+        2733.6,
+        2681.9,
+        2630.3,
+        2578.6,
+        2527.0,
+        2475.3,
+        2423.7,
+        2372.0,
+        2320.4
+      ]
+    }
+  }
+}
